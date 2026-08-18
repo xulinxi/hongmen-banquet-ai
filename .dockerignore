@@ -1,0 +1,15 @@
+.git
+.gitignore
+.env
+.streamlit/secrets.toml
+.venv
+__pycache__
+**/__pycache__
+.pytest_cache
+.dlt
+.project-notes
+data/processed
+*.pyc
+*.sqlite3
+*.duckdb
+.DS_Store

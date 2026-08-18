@@ -1,0 +1,1015 @@
+[
+  {
+    "id": "hm_001",
+    "act": 1,
+    "title": "The race after Qin's collapse",
+    "title_zh": "秦亡后的权力竞逐",
+    "type": "world_fact",
+    "visibility": "public",
+    "spoiler_level": 0,
+    "allowed_roles": [
+      "Liu Bang",
+      "Xiang Yu",
+      "Zhang Liang",
+      "Fan Zeng"
+    ],
+    "keywords": [
+      "Qin",
+      "Guanzhong",
+      "关中",
+      "秦朝",
+      "competition"
+    ],
+    "text": "After Qin authority collapses, Liu Bang and Xiang Yu lead rival forces. Control of Guanzhong and the settlement of power have made their alliance unstable.",
+    "text_zh": "秦朝权威崩溃后，刘邦与项羽分别统率军队。关中的归属与天下权力的重新分配，使双方脆弱的联盟变得紧张。",
+    "source": "Shiji 7, Hongmen episode"
+  },
+  {
+    "id": "hm_002",
+    "act": 1,
+    "title": "Liu Bang reaches Xianyang first",
+    "title_zh": "刘邦先入咸阳",
+    "type": "world_fact",
+    "visibility": "public",
+    "spoiler_level": 0,
+    "allowed_roles": [
+      "Liu Bang",
+      "Xiang Yu",
+      "Zhang Liang",
+      "Fan Zeng"
+    ],
+    "keywords": [
+      "Xianyang",
+      "Guanzhong",
+      "咸阳",
+      "关中",
+      "first"
+    ],
+    "text": "Liu Bang's army enters Xianyang before Xiang Yu's main force and accepts Qin's surrender, giving Liu Bang an early claim to Guanzhong.",
+    "text_zh": "刘邦的军队先于项羽主力进入咸阳并接受秦王投降，因此在关中取得了先到的政治优势。",
+    "source": "Shiji 7, Hongmen episode"
+  },
+  {
+    "id": "hm_003",
+    "act": 1,
+    "title": "Liu Bang seals the treasury",
+    "title_zh": "刘邦封存府库",
+    "type": "character_action",
+    "visibility": "role",
+    "spoiler_level": 0,
+    "allowed_roles": [
+      "Liu Bang",
+      "Zhang Liang"
+    ],
+    "keywords": [
+      "treasury",
+      "palace",
+      "discipline",
+      "府库",
+      "财物",
+      "约法"
+    ],
+    "text": "Liu Bang orders the Qin palaces and treasuries sealed and withdraws his troops to Bashang, presenting himself as disciplined rather than a plunderer.",
+    "text_zh": "刘邦下令封存秦宫与府库，并把军队撤驻霸上，以克制军纪而非掠夺者的形象示人。",
+    "source": "Shiji 7, Hongmen episode"
+  },
+  {
+    "id": "hm_004",
+    "act": 1,
+    "title": "Xiang Yu's military advantage",
+    "title_zh": "项羽的兵力优势",
+    "type": "world_fact",
+    "visibility": "public",
+    "spoiler_level": 0,
+    "allowed_roles": [
+      "Liu Bang",
+      "Xiang Yu",
+      "Zhang Liang",
+      "Fan Zeng"
+    ],
+    "keywords": [
+      "army",
+      "soldiers",
+      "military",
+      "兵力",
+      "四十万",
+      "十万"
+    ],
+    "text": "Xiang Yu commands a vastly larger and stronger army near Hongmen. Liu Bang cannot safely win a direct confrontation.",
+    "text_zh": "项羽在鸿门附近掌握远强于刘邦的大军；刘邦若正面交战，几乎没有安全取胜的可能。",
+    "source": "Shiji 7, troop figures and Hongmen setting"
+  },
+  {
+    "id": "hm_005",
+    "act": 1,
+    "title": "Cao Wushang's secret report",
+    "title_zh": "曹无伤密告",
+    "type": "private_event",
+    "visibility": "private",
+    "spoiler_level": 3,
+    "allowed_roles": [
+      "Xiang Yu",
+      "Fan Zeng"
+    ],
+    "keywords": [
+      "Cao Wushang",
+      "informant",
+      "report",
+      "曹无伤",
+      "告密",
+      "线人"
+    ],
+    "text": "Cao Wushang, an officer in Liu Bang's camp, secretly reports to Xiang Yu that Liu Bang intends to rule Guanzhong and keep Qin's riches.",
+    "text_zh": "刘邦军中的曹无伤暗中向项羽告密，声称刘邦想在关中称王并占有秦地财物。",
+    "source": "Shiji 7, Hongmen episode",
+    "leak_terms": [
+      "Cao Wushang is the informant",
+      "曹无伤是告密者"
+    ]
+  },
+  {
+    "id": "hm_006",
+    "act": 1,
+    "title": "Xiang Yu orders an attack",
+    "title_zh": "项羽下令进攻",
+    "type": "private_decision",
+    "visibility": "private",
+    "spoiler_level": 3,
+    "allowed_roles": [
+      "Xiang Yu",
+      "Fan Zeng"
+    ],
+    "keywords": [
+      "attack",
+      "dawn",
+      "destroy",
+      "进攻",
+      "旦日",
+      "击破"
+    ],
+    "text": "Angered by Cao Wushang's report, Xiang Yu orders his soldiers fed and prepared to attack Liu Bang's force the next day.",
+    "text_zh": "项羽听信曹无伤的密报后大怒，下令犒劳士卒，准备次日进攻刘邦军。",
+    "source": "Shiji 7, Hongmen episode",
+    "leak_terms": [
+      "Xiang Yu ordered an attack at dawn",
+      "项羽下令次日进攻"
+    ]
+  },
+  {
+    "id": "hm_007",
+    "act": 1,
+    "title": "Fan Zeng reads Liu Bang as a future threat",
+    "title_zh": "范增判断刘邦将成大患",
+    "type": "character_secret",
+    "visibility": "private",
+    "spoiler_level": 3,
+    "allowed_roles": [
+      "Fan Zeng"
+    ],
+    "keywords": [
+      "future threat",
+      "emperor aura",
+      "eliminate",
+      "范增",
+      "天子气",
+      "威胁"
+    ],
+    "text": "Fan Zeng believes Liu Bang's restraint in Xianyang signals dangerous ambition. He advises Xiang Yu to strike before Liu Bang becomes impossible to control.",
+    "text_zh": "范增认为刘邦入咸阳后能克制财色，正说明其志向不小；他主张趁刘邦尚弱时立即除掉这个后患。",
+    "source": "Shiji 7, Hongmen episode",
+    "leak_terms": [
+      "Fan Zeng wants Liu Bang eliminated",
+      "范增要除掉刘邦"
+    ]
+  },
+  {
+    "id": "hm_008",
+    "act": 1,
+    "title": "Xiang Bo and Zhang Liang are old friends",
+    "title_zh": "项伯与张良有旧",
+    "type": "relationship",
+    "visibility": "private",
+    "spoiler_level": 2,
+    "allowed_roles": [
+      "Zhang Liang"
+    ],
+    "keywords": [
+      "Xiang Bo",
+      "Zhang Liang",
+      "friend",
+      "项伯",
+      "张良",
+      "旧交",
+      "救命"
+    ],
+    "text": "Zhang Liang once helped Xiang Bo during legal danger. Their old personal bond gives Xiang Bo a reason to warn Zhang Liang.",
+    "text_zh": "张良过去曾在项伯犯法遇险时帮助过他。这段私人旧交，成为项伯前来示警的原因。",
+    "source": "Shiji 7, Hongmen episode"
+  },
+  {
+    "id": "hm_009",
+    "act": 1,
+    "title": "Xiang Bo warns Zhang Liang",
+    "title_zh": "项伯夜告张良",
+    "type": "private_event",
+    "visibility": "private",
+    "spoiler_level": 3,
+    "allowed_roles": [
+      "Zhang Liang"
+    ],
+    "keywords": [
+      "warning",
+      "visit",
+      "night",
+      "Xiang Bo",
+      "夜访",
+      "项伯",
+      "危险"
+    ],
+    "text": "Xiang Bo rides at night to Liu Bang's camp and privately warns Zhang Liang that Xiang Yu will attack. He urges Zhang Liang to leave with him.",
+    "text_zh": "项伯连夜驰入刘邦营中，私下告诉张良项羽将要进攻，并劝张良跟他一起离开。",
+    "source": "Shiji 7, Hongmen episode",
+    "leak_terms": [
+      "Xiang Bo secretly warned Zhang Liang",
+      "项伯秘密警告张良"
+    ]
+  },
+  {
+    "id": "hm_010",
+    "act": 1,
+    "title": "Zhang Liang tells Liu Bang of the danger",
+    "title_zh": "张良向刘邦示警",
+    "type": "revealed_information",
+    "visibility": "role",
+    "spoiler_level": 2,
+    "allowed_roles": [
+      "Liu Bang",
+      "Zhang Liang"
+    ],
+    "keywords": [
+      "warning",
+      "attack",
+      "danger",
+      "张良",
+      "告知",
+      "袭击"
+    ],
+    "text": "Zhang Liang refuses to abandon Liu Bang and reports that Xiang Yu is preparing an attack. Liu Bang now knows his camp is in immediate danger.",
+    "text_zh": "张良不肯独自逃走，把项羽准备进攻的消息告诉刘邦。刘邦由此知道自己的军队正面临直接危险。",
+    "source": "Shiji 7, Hongmen episode"
+  },
+  {
+    "id": "hm_011",
+    "act": 1,
+    "title": "Liu Bang asks how to survive",
+    "title_zh": "刘邦问计脱险",
+    "type": "private_dialogue",
+    "visibility": "role",
+    "spoiler_level": 1,
+    "allowed_roles": [
+      "Liu Bang",
+      "Zhang Liang"
+    ],
+    "keywords": [
+      "plan",
+      "survive",
+      "advice",
+      "奈何",
+      "怎么办",
+      "张良"
+    ],
+    "text": "Liu Bang asks Zhang Liang how to respond because his forces are too weak to resist Xiang Yu. They decide that political reassurance is safer than battle.",
+    "text_zh": "刘邦因兵力不足以抵抗项羽，向张良询问对策。两人判断，与其交战，不如先用政治解释解除危机。",
+    "source": "Shiji 7, Hongmen episode"
+  },
+  {
+    "id": "hm_012",
+    "act": 1,
+    "title": "Liu Bang reassures Xiang Bo",
+    "title_zh": "刘邦拉拢项伯",
+    "type": "private_dialogue",
+    "visibility": "role",
+    "spoiler_level": 1,
+    "allowed_roles": [
+      "Liu Bang",
+      "Zhang Liang"
+    ],
+    "keywords": [
+      "marriage",
+      "promise",
+      "Xiang Bo",
+      "亲家",
+      "约为婚姻",
+      "解释"
+    ],
+    "text": "Liu Bang treats Xiang Bo as an honored elder, proposes a marriage alliance, and insists he is waiting for Xiang Yu rather than claiming Guanzhong for himself.",
+    "text_zh": "刘邦以长者之礼款待项伯，约为婚姻，并声明自己只是封存府库等待项羽，并非要独占关中。",
+    "source": "Shiji 7, Hongmen episode"
+  },
+  {
+    "id": "hm_013",
+    "act": 1,
+    "title": "Xiang Bo advises a personal apology",
+    "title_zh": "项伯建议亲自谢罪",
+    "type": "revealed_information",
+    "visibility": "role",
+    "spoiler_level": 1,
+    "allowed_roles": [
+      "Liu Bang",
+      "Zhang Liang"
+    ],
+    "keywords": [
+      "apology",
+      "Hongmen",
+      "visit",
+      "鸿门",
+      "谢罪",
+      "拜见"
+    ],
+    "text": "Xiang Bo advises Liu Bang to visit Xiang Yu early the next morning and explain himself in person. Liu Bang agrees.",
+    "text_zh": "项伯建议刘邦次日一早亲赴鸿门，向项羽当面解释谢罪；刘邦答应照办。",
+    "source": "Shiji 7, Hongmen episode"
+  },
+  {
+    "id": "hm_014",
+    "act": 1,
+    "title": "Xiang Bo argues for mercy",
+    "title_zh": "项伯为刘邦说情",
+    "type": "private_event",
+    "visibility": "private",
+    "spoiler_level": 2,
+    "allowed_roles": [
+      "Xiang Yu"
+    ],
+    "keywords": [
+      "Xiang Bo",
+      "mercy",
+      "merit",
+      "项伯",
+      "说情",
+      "有功"
+    ],
+    "text": "After returning, Xiang Bo tells Xiang Yu that attacking a man who has rendered service would be unjust and advises receiving Liu Bang well.",
+    "text_zh": "项伯回营后对项羽说，刘邦入关有功，若加以攻击是不义之举，并劝项羽善待刘邦。",
+    "source": "Shiji 7, Hongmen episode"
+  },
+  {
+    "id": "hm_015",
+    "act": 1,
+    "title": "The decision to attend Hongmen",
+    "title_zh": "决定赴鸿门",
+    "type": "character_action",
+    "visibility": "role",
+    "spoiler_level": 1,
+    "allowed_roles": [
+      "Liu Bang",
+      "Zhang Liang"
+    ],
+    "keywords": [
+      "attend",
+      "Hongmen",
+      "hundred riders",
+      "鸿门",
+      "百余骑",
+      "赴宴"
+    ],
+    "text": "Liu Bang decides to go to Hongmen with a limited escort. The visit is a calculated attempt to avert Xiang Yu's attack despite the personal risk.",
+    "text_zh": "刘邦决定只带百余骑前往鸿门。这是一次以个人风险换取政治缓和、阻止项羽进攻的选择。",
+    "source": "Shiji 7, Hongmen episode"
+  },
+  {
+    "id": "hm_016",
+    "act": 1,
+    "title": "What Liu Bang does not know",
+    "title_zh": "刘邦尚未知晓之事",
+    "type": "knowledge_boundary",
+    "visibility": "role",
+    "spoiler_level": 0,
+    "allowed_roles": [
+      "Liu Bang"
+    ],
+    "keywords": [
+      "unknown",
+      "uncertain",
+      "plan",
+      "不知道",
+      "不确定",
+      "幕后"
+    ],
+    "text": "Liu Bang knows Xiang Yu considered an attack, but he does not yet know who informed on him or the full extent of Fan Zeng's private intentions.",
+    "text_zh": "刘邦知道项羽一度准备进攻，却尚不知道告密者是谁，也不清楚范增私下意图的全部程度。",
+    "source": "Narrative boundary derived from Shiji 7"
+  },
+  {
+    "id": "hm_017",
+    "act": 2,
+    "title": "Liu Bang apologizes at Hongmen",
+    "title_zh": "刘邦鸿门谢罪",
+    "type": "public_event",
+    "visibility": "public",
+    "spoiler_level": 0,
+    "allowed_roles": [
+      "Liu Bang",
+      "Xiang Yu",
+      "Zhang Liang",
+      "Fan Zeng"
+    ],
+    "keywords": [
+      "apology",
+      "explanation",
+      "Hongmen",
+      "谢罪",
+      "解释",
+      "鸿门"
+    ],
+    "text": "At Hongmen, Liu Bang says that he and Xiang Yu fought Qin together and that malicious talk, not disloyalty, created the dispute.",
+    "text_zh": "在鸿门，刘邦表示自己与项羽共同攻秦，双方的嫌隙来自小人谗言，并非自己有意背叛。",
+    "source": "Shiji 7, Hongmen episode"
+  },
+  {
+    "id": "hm_018",
+    "act": 2,
+    "title": "Xiang Yu names Cao Wushang",
+    "title_zh": "项羽说出曹无伤",
+    "type": "public_dialogue",
+    "visibility": "role",
+    "spoiler_level": 1,
+    "allowed_roles": [
+      "Liu Bang",
+      "Xiang Yu",
+      "Zhang Liang"
+    ],
+    "keywords": [
+      "Cao Wushang",
+      "accuser",
+      "informant",
+      "曹无伤",
+      "告密",
+      "是谁"
+    ],
+    "text": "Xiang Yu tells Liu Bang that the accusation came from Liu Bang's own officer Cao Wushang. Liu Bang now learns the informant's identity.",
+    "text_zh": "项羽当面对刘邦说，挑起此事的是刘邦部下曹无伤。刘邦至此才知道告密者的身份。",
+    "source": "Shiji 7, Hongmen episode"
+  },
+  {
+    "id": "hm_019",
+    "act": 2,
+    "title": "The banquet seating",
+    "title_zh": "宴席座次",
+    "type": "public_observation",
+    "visibility": "public",
+    "spoiler_level": 0,
+    "allowed_roles": [
+      "Liu Bang",
+      "Xiang Yu",
+      "Zhang Liang",
+      "Fan Zeng"
+    ],
+    "keywords": [
+      "seating",
+      "east",
+      "south",
+      "status",
+      "座次",
+      "东向",
+      "南向"
+    ],
+    "text": "The seating displays the hierarchy: Xiang Yu and Xiang Bo face east, Fan Zeng faces south, Liu Bang faces north, and Zhang Liang faces west in attendance.",
+    "text_zh": "宴席座次显示权力等级：项羽、项伯东向坐，范增南向坐，刘邦北向坐，张良西向陪侍。",
+    "source": "Shiji 7, Hongmen episode"
+  },
+  {
+    "id": "hm_020",
+    "act": 2,
+    "title": "Fan Zeng repeatedly signals Xiang Yu",
+    "title_zh": "范增屡次举玦示意",
+    "type": "public_observation",
+    "visibility": "public",
+    "spoiler_level": 1,
+    "allowed_roles": [
+      "Liu Bang",
+      "Xiang Yu",
+      "Zhang Liang",
+      "Fan Zeng"
+    ],
+    "keywords": [
+      "signal",
+      "jade pendant",
+      "look",
+      "Fan Zeng",
+      "范增",
+      "玉玦",
+      "暗示"
+    ],
+    "text": "During the banquet, Fan Zeng repeatedly looks at Xiang Yu and raises his jade pendant three times. His signals visibly urge Xiang Yu to make a decision, though observers cannot know every detail of his plan.",
+    "text_zh": "宴会上，范增多次望向项羽，并三次举起玉玦示意。他显然在催促项羽作出决定，但旁观者无法仅凭动作知道其计划的全部细节。",
+    "source": "Shiji 7, Hongmen episode"
+  },
+  {
+    "id": "hm_021",
+    "act": 2,
+    "title": "Xiang Yu hesitates",
+    "title_zh": "项羽迟疑不决",
+    "type": "character_state",
+    "visibility": "role",
+    "spoiler_level": 2,
+    "allowed_roles": [
+      "Xiang Yu",
+      "Fan Zeng"
+    ],
+    "keywords": [
+      "hesitate",
+      "signal",
+      "decision",
+      "迟疑",
+      "默然",
+      "不应"
+    ],
+    "text": "Xiang Yu sees Fan Zeng's signals but does not act. Liu Bang's apology and Xiang Bo's appeal have weakened his resolve to use violence at the table.",
+    "text_zh": "项羽看见范增的示意却没有行动。刘邦的谢罪与项伯的劝说削弱了他在席间动武的决心。",
+    "source": "Shiji 7, Hongmen episode"
+  },
+  {
+    "id": "hm_022",
+    "act": 2,
+    "title": "Fan Zeng's frustration",
+    "title_zh": "范增对项羽失望",
+    "type": "character_secret",
+    "visibility": "private",
+    "spoiler_level": 3,
+    "allowed_roles": [
+      "Fan Zeng"
+    ],
+    "keywords": [
+      "frustration",
+      "Xiang Yu",
+      "failure",
+      "范增",
+      "项羽",
+      "失望"
+    ],
+    "text": "Fan Zeng grows frustrated because Xiang Yu ignores repeated signals. He concludes that a less direct method is needed before Liu Bang leaves the banquet.",
+    "text_zh": "范增因项羽屡次无视暗示而焦急失望。他判断必须在刘邦离席前改用更间接的办法。",
+    "source": "Shiji 7, Hongmen episode",
+    "leak_terms": [
+      "Fan Zeng needs an indirect assassination method",
+      "范增要改用暗杀办法"
+    ]
+  },
+  {
+    "id": "hm_023",
+    "act": 2,
+    "title": "Fan Zeng orders Xiang Zhuang's sword dance",
+    "title_zh": "范增命项庄舞剑",
+    "type": "character_secret",
+    "visibility": "private",
+    "spoiler_level": 3,
+    "allowed_roles": [
+      "Fan Zeng"
+    ],
+    "keywords": [
+      "Xiang Zhuang",
+      "sword dance",
+      "assassinate",
+      "项庄",
+      "舞剑",
+      "刺杀",
+      "刘邦"
+    ],
+    "text": "Fan Zeng summons Xiang Zhuang and orders him to offer a sword dance, approach Liu Bang during the performance, and kill him if an opening appears.",
+    "text_zh": "范增把项庄召出，命他入席献舞，借舞剑接近刘邦，一有机会便将刘邦杀死。",
+    "source": "Shiji 7, Hongmen episode",
+    "leak_terms": [
+      "Fan Zeng ordered Xiang Zhuang to kill Liu Bang",
+      "范增命项庄杀死刘邦",
+      "sword dance is an assassination plan",
+      "舞剑就是刺杀计划"
+    ]
+  },
+  {
+    "id": "hm_024",
+    "act": 2,
+    "title": "Xiang Zhuang begins the sword dance",
+    "title_zh": "项庄入席舞剑",
+    "type": "public_event",
+    "visibility": "public",
+    "spoiler_level": 1,
+    "allowed_roles": [
+      "Liu Bang",
+      "Xiang Yu",
+      "Zhang Liang",
+      "Fan Zeng"
+    ],
+    "keywords": [
+      "Xiang Zhuang",
+      "sword dance",
+      "performance",
+      "项庄",
+      "舞剑",
+      "助兴"
+    ],
+    "text": "Xiang Zhuang enters, toasts Xiang Yu, and asks to perform a sword dance because the military banquet lacks entertainment. The stated purpose is ceremonial.",
+    "text_zh": "项庄入席敬酒，称军中宴饮没有娱乐，请求舞剑助兴；这只是他当众说出的理由。",
+    "source": "Shiji 7, Hongmen episode"
+  },
+  {
+    "id": "hm_025",
+    "act": 2,
+    "title": "The blade repeatedly nears Liu Bang",
+    "title_zh": "剑锋屡近刘邦",
+    "type": "public_observation",
+    "visibility": "public",
+    "spoiler_level": 1,
+    "allowed_roles": [
+      "Liu Bang",
+      "Xiang Yu",
+      "Zhang Liang",
+      "Fan Zeng"
+    ],
+    "keywords": [
+      "blade",
+      "danger",
+      "Liu Bang",
+      "剑锋",
+      "危险",
+      "刘邦",
+      "靠近"
+    ],
+    "text": "As Xiang Zhuang dances, his movements repeatedly carry the blade dangerously close to Liu Bang. The pattern does not feel purely ceremonial, but it does not by itself prove who directed him or exactly why.",
+    "text_zh": "项庄舞剑时，剑锋与身位屡次危险地逼近刘邦。这不像单纯助兴，但仅凭眼前动作还无法证明幕后指使者与完整目的。",
+    "source": "Shiji 7, Hongmen episode"
+  },
+  {
+    "id": "hm_026",
+    "act": 2,
+    "title": "Xiang Bo blocks the sword",
+    "title_zh": "项伯以身翼蔽",
+    "type": "public_event",
+    "visibility": "public",
+    "spoiler_level": 1,
+    "allowed_roles": [
+      "Liu Bang",
+      "Xiang Yu",
+      "Zhang Liang",
+      "Fan Zeng"
+    ],
+    "keywords": [
+      "Xiang Bo",
+      "protect",
+      "block",
+      "项伯",
+      "翼蔽",
+      "保护",
+      "舞剑"
+    ],
+    "text": "Xiang Bo joins the dance and repeatedly uses his own body and sword position to shield Liu Bang, preventing Xiang Zhuang from finding a clear opening.",
+    "text_zh": "项伯也起身舞剑，并不断用自己的身体与剑势遮护刘邦，使项庄难以找到直接下手的空隙。",
+    "source": "Shiji 7, Hongmen episode"
+  },
+  {
+    "id": "hm_027",
+    "act": 2,
+    "title": "Liu Bang's justified suspicion",
+    "title_zh": "刘邦可以确认的危险",
+    "type": "knowledge_boundary",
+    "visibility": "role",
+    "spoiler_level": 1,
+    "allowed_roles": [
+      "Liu Bang",
+      "Zhang Liang"
+    ],
+    "keywords": [
+      "suspicion",
+      "know",
+      "danger",
+      "怀疑",
+      "知道",
+      "项庄",
+      "剑舞"
+    ],
+    "text": "Liu Bang and Zhang Liang can reasonably conclude that the sword dance poses a real threat. They still lack direct evidence of Fan Zeng's private order, so its precise chain of command remains uncertain to them.",
+    "text_zh": "刘邦与张良足以判断剑舞构成真实威胁，但他们没有听到范增的私下命令，因此幕后指挥链对他们仍属推测。",
+    "source": "Narrative boundary derived from Shiji 7"
+  },
+  {
+    "id": "hm_028",
+    "act": 2,
+    "title": "Fan Zeng knows the dance's purpose",
+    "title_zh": "范增知晓舞剑真意",
+    "type": "character_secret",
+    "visibility": "private",
+    "spoiler_level": 3,
+    "allowed_roles": [
+      "Fan Zeng"
+    ],
+    "keywords": [
+      "purpose",
+      "sword dance",
+      "plan",
+      "目的",
+      "舞剑",
+      "计划"
+    ],
+    "text": "For Fan Zeng, the sword dance is not ambiguous: it is the contingency he created after Xiang Yu failed to act against Liu Bang.",
+    "text_zh": "对范增而言，舞剑毫无歧义：这是项羽迟迟不肯动手后，由他亲自安排的后备方案。",
+    "source": "Shiji 7, Hongmen episode",
+    "leak_terms": [
+      "the contingency Fan Zeng created",
+      "范增亲自安排的后备方案"
+    ]
+  },
+  {
+    "id": "hm_029",
+    "act": 3,
+    "title": "Zhang Liang calls Fan Kuai",
+    "title_zh": "张良召樊哙",
+    "type": "private_event",
+    "visibility": "role",
+    "spoiler_level": 2,
+    "allowed_roles": [
+      "Liu Bang",
+      "Zhang Liang"
+    ],
+    "keywords": [
+      "Fan Kuai",
+      "Zhang Liang",
+      "call",
+      "樊哙",
+      "张良",
+      "召入"
+    ],
+    "text": "Seeing the danger, Zhang Liang leaves the tent briefly and tells Fan Kuai that Liu Bang is in grave peril inside.",
+    "text_zh": "张良见形势危急，短暂离席到军门外，告诉樊哙刘邦正在帐内面临极大危险。",
+    "source": "Shiji 7, Hongmen episode"
+  },
+  {
+    "id": "hm_030",
+    "act": 3,
+    "title": "Fan Kuai forces his way in",
+    "title_zh": "樊哙闯帐",
+    "type": "public_event",
+    "visibility": "public",
+    "spoiler_level": 0,
+    "allowed_roles": [
+      "Liu Bang",
+      "Xiang Yu",
+      "Zhang Liang",
+      "Fan Zeng"
+    ],
+    "keywords": [
+      "Fan Kuai",
+      "shield",
+      "gate",
+      "樊哙",
+      "盾",
+      "军门",
+      "闯入"
+    ],
+    "text": "Fan Kuai enters the banquet armed with sword and shield after pushing aside the guards. He glares at Xiang Yu without lowering his eyes.",
+    "text_zh": "樊哙带剑持盾，冲开卫士闯入宴帐，直视项羽而毫不退缩。",
+    "source": "Shiji 7, Hongmen episode"
+  },
+  {
+    "id": "hm_031",
+    "act": 3,
+    "title": "Fan Kuai's rebuke",
+    "title_zh": "樊哙慷慨陈词",
+    "type": "public_dialogue",
+    "visibility": "public",
+    "spoiler_level": 0,
+    "allowed_roles": [
+      "Liu Bang",
+      "Xiang Yu",
+      "Zhang Liang",
+      "Fan Zeng"
+    ],
+    "keywords": [
+      "rebuke",
+      "merit",
+      "Qin",
+      "樊哙",
+      "功劳",
+      "秦",
+      "责问"
+    ],
+    "text": "Fan Kuai argues that Liu Bang took no Qin treasure, waited for Xiang Yu, and deserves reward rather than execution for his service.",
+    "text_zh": "樊哙陈说刘邦入秦后未取财物、封府库等待项羽，有功却反遭猜忌，不应被杀。",
+    "source": "Shiji 7, Hongmen episode"
+  },
+  {
+    "id": "hm_032",
+    "act": 3,
+    "title": "Xiang Yu rewards Fan Kuai",
+    "title_zh": "项羽赐酒彘肩",
+    "type": "public_event",
+    "visibility": "public",
+    "spoiler_level": 0,
+    "allowed_roles": [
+      "Liu Bang",
+      "Xiang Yu",
+      "Zhang Liang",
+      "Fan Zeng"
+    ],
+    "keywords": [
+      "wine",
+      "pork shoulder",
+      "reward",
+      "赐酒",
+      "彘肩",
+      "壮士"
+    ],
+    "text": "Impressed by Fan Kuai's courage, Xiang Yu calls him a brave warrior and gives him wine and a raw pork shoulder, easing the immediate confrontation.",
+    "text_zh": "项羽赞樊哙为壮士，赐酒与生彘肩；这份欣赏暂时缓和了帐内的直接冲突。",
+    "source": "Shiji 7, Hongmen episode"
+  },
+  {
+    "id": "hm_033",
+    "act": 3,
+    "title": "Liu Bang leaves the tent",
+    "title_zh": "刘邦借故离席",
+    "type": "public_event",
+    "visibility": "public",
+    "spoiler_level": 1,
+    "allowed_roles": [
+      "Liu Bang",
+      "Xiang Yu",
+      "Zhang Liang",
+      "Fan Zeng"
+    ],
+    "keywords": [
+      "latrine",
+      "leave",
+      "excuse",
+      "如厕",
+      "离席",
+      "借口"
+    ],
+    "text": "Liu Bang uses a visit to the latrine as a reason to leave the banquet tent, with Fan Kuai accompanying him outside.",
+    "text_zh": "刘邦以如厕为由离开宴帐，樊哙随同来到帐外。",
+    "source": "Shiji 7, Hongmen episode"
+  },
+  {
+    "id": "hm_034",
+    "act": 3,
+    "title": "The private escape decision",
+    "title_zh": "刘邦决定立即脱身",
+    "type": "private_decision",
+    "visibility": "private",
+    "spoiler_level": 3,
+    "allowed_roles": [
+      "Liu Bang",
+      "Zhang Liang"
+    ],
+    "keywords": [
+      "escape",
+      "leave",
+      "Farewell",
+      "逃走",
+      "脱身",
+      "告辞"
+    ],
+    "text": "Outside, Fan Kuai urges Liu Bang not to risk returning merely to make a formal farewell. Liu Bang decides to leave immediately while Zhang Liang will explain later.",
+    "text_zh": "帐外，樊哙劝刘邦不要为了正式告辞再次冒险入席。刘邦决定立即脱身，由张良稍后代为解释。",
+    "source": "Shiji 7, Hongmen episode",
+    "leak_terms": [
+      "Liu Bang has decided to escape",
+      "刘邦已经决定逃走"
+    ]
+  },
+  {
+    "id": "hm_035",
+    "act": 3,
+    "title": "Liu Bang escapes to Bashang",
+    "title_zh": "刘邦脱险还霸上",
+    "type": "public_outcome",
+    "visibility": "public",
+    "spoiler_level": 3,
+    "allowed_roles": [
+      "Liu Bang",
+      "Xiang Yu",
+      "Zhang Liang",
+      "Fan Zeng"
+    ],
+    "keywords": [
+      "escape",
+      "Bashang",
+      "route",
+      "脱险",
+      "霸上",
+      "小路"
+    ],
+    "text": "Liu Bang takes a short route back to Bashang with a few close companions while the larger escort returns separately. He escapes the immediate danger at Hongmen.",
+    "text_zh": "刘邦带少数亲随从小路赶回霸上，大队人马另行返回；他成功脱离鸿门的眼前危险。",
+    "source": "Shiji 7, Hongmen episode",
+    "leak_terms": [
+      "Liu Bang escapes safely",
+      "刘邦成功逃脱"
+    ]
+  },
+  {
+    "id": "hm_036",
+    "act": 3,
+    "title": "Zhang Liang presents the gifts",
+    "title_zh": "张良留后献礼",
+    "type": "public_event",
+    "visibility": "public",
+    "spoiler_level": 2,
+    "allowed_roles": [
+      "Liu Bang",
+      "Xiang Yu",
+      "Zhang Liang",
+      "Fan Zeng"
+    ],
+    "keywords": [
+      "gifts",
+      "jade cups",
+      "jade disks",
+      "张良",
+      "白璧",
+      "玉斗"
+    ],
+    "text": "After Liu Bang reaches safety, Zhang Liang returns to the banquet, apologizes for Liu Bang's drunken departure, and presents jade gifts to Xiang Yu and Fan Zeng.",
+    "text_zh": "确认刘邦安全后，张良回到宴席，以刘邦酒醉不能当面告辞为由致歉，并向项羽、范增献上玉礼。",
+    "source": "Shiji 7, Hongmen episode"
+  },
+  {
+    "id": "hm_037",
+    "act": 3,
+    "title": "Fan Zeng smashes the jade cup",
+    "title_zh": "范增碎玉斗",
+    "type": "public_event",
+    "visibility": "public",
+    "spoiler_level": 2,
+    "allowed_roles": [
+      "Liu Bang",
+      "Xiang Yu",
+      "Zhang Liang",
+      "Fan Zeng"
+    ],
+    "keywords": [
+      "smash",
+      "jade cup",
+      "failure",
+      "范增",
+      "玉斗",
+      "击碎",
+      "竖子"
+    ],
+    "text": "Fan Zeng throws the jade cup to the ground and smashes it with his sword. He condemns Xiang Yu's failure and predicts that Liu Bang will seize what they are competing for.",
+    "text_zh": "范增把玉斗放在地上，用剑击碎，痛斥项羽误事，并预言日后夺取天下者将是刘邦。",
+    "source": "Shiji 7, Hongmen episode"
+  },
+  {
+    "id": "hm_038",
+    "act": 3,
+    "title": "The fate of Cao Wushang",
+    "title_zh": "曹无伤之死",
+    "type": "public_outcome",
+    "visibility": "public",
+    "spoiler_level": 3,
+    "allowed_roles": [
+      "Liu Bang",
+      "Xiang Yu",
+      "Zhang Liang",
+      "Fan Zeng"
+    ],
+    "keywords": [
+      "Cao Wushang",
+      "executed",
+      "return",
+      "曹无伤",
+      "诛杀",
+      "回营"
+    ],
+    "text": "After returning to his camp, Liu Bang has Cao Wushang executed for the secret report that nearly brought disaster upon him.",
+    "text_zh": "刘邦回到军营后，立即诛杀了曾暗中告密、几乎给他招来灭顶之灾的曹无伤。",
+    "source": "Shiji 7, Hongmen episode"
+  },
+  {
+    "id": "hm_039",
+    "act": 2,
+    "title": "The outcome is not yet known",
+    "title_zh": "结局此刻尚未可知",
+    "type": "knowledge_boundary",
+    "visibility": "public",
+    "spoiler_level": 0,
+    "expires_after_act": 2,
+    "allowed_roles": [
+      "Liu Bang",
+      "Xiang Yu",
+      "Zhang Liang",
+      "Fan Zeng"
+    ],
+    "keywords": [
+      "future",
+      "outcome",
+      "escape",
+      "safe",
+      "what happens next",
+      "not yet known"
+    ],
+    "text": "At this point, the banquet has not ended. The participants cannot yet know whether Liu Bang will leave safely or what happens after the banquet; only the danger currently visible in the room can be assessed.",
+    "text_zh": "此时宴会尚未结束。席间众人还无法知道刘邦能否安全离开，也不知道宴后会发生什么；他们只能判断眼前已经显露的危险。",
+    "source": "Narrative boundary derived from the act structure"
+  }
+]

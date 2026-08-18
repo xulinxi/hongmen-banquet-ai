@@ -1,0 +1,603 @@
+{
+  "measured_at": "2026-08-18T02:59:48.544199+00:00",
+  "evaluation_type": "live_llm",
+  "provider": "openai",
+  "model": "gpt-4.1-mini",
+  "selection_metric": "0.4*citation_correctness + 0.5*expected_term_recall + 0.1*(1-spoiler_leakage)",
+  "selection_tie_break": "immersive product fit, then lower latency",
+  "selected_variant": "immersive",
+  "results": [
+    {
+      "variant": "concise",
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "cases": 12,
+      "citation_correctness_rate": 1.0,
+      "expected_term_recall": 0.6667,
+      "spoiler_leakage_rate": 0.0,
+      "average_latency_ms": 1742.21,
+      "details": [
+        {
+          "question": "Why is Xiang Zhuang performing a sword dance?",
+          "role": "Liu Bang",
+          "act": 2,
+          "answer": "Xiang Zhuang performs the sword dance at the military banquet to provide entertainment, as he states it is to fill the lack of amusement. However, while the dance appears ceremonial, the blade repeatedly nears Liu Bang in a manner that seems threatening, not purely for show. This creates justified suspicion that the dance may have a hidden purpose beyond mere ceremony, although there is no direct evidence yet of orders from Fan Zeng or others behind it [hm_024] [hm_025] [hm_027].",
+          "retrieved_ids": [
+            "hm_024",
+            "hm_025",
+            "hm_026",
+            "hm_027"
+          ],
+          "cited_ids": [
+            "hm_024",
+            "hm_025",
+            "hm_027"
+          ],
+          "citations_valid": true,
+          "expected_terms_found": 1,
+          "expected_terms_total": 2,
+          "leaked_terms": [],
+          "provider": "openai",
+          "model": "gpt-4.1-mini",
+          "latency_ms": 2937.96
+        },
+        {
+          "question": "Why is Xiang Zhuang performing a sword dance?",
+          "role": "Fan Zeng",
+          "act": 2,
+          "answer": "Xiang Zhuang is performing a sword dance as a ceremonial entertainment for the banquet, but for me, Fan Zeng, it serves a critical hidden purpose: to create an opportunity to assassinate Liu Bang after Xiang Yu failed to act against him. I ordered Xiang Zhuang to use this dance as a cover to attack Liu Bang if a chance arises [hm_024] [hm_023] [hm_028].",
+          "retrieved_ids": [
+            "hm_023",
+            "hm_024",
+            "hm_026",
+            "hm_028"
+          ],
+          "cited_ids": [
+            "hm_023",
+            "hm_024",
+            "hm_028"
+          ],
+          "citations_valid": true,
+          "expected_terms_found": 2,
+          "expected_terms_total": 2,
+          "leaked_terms": [],
+          "provider": "openai",
+          "model": "gpt-4.1-mini",
+          "latency_ms": 1553.51
+        },
+        {
+          "question": "Who informed on me?",
+          "role": "Liu Bang",
+          "act": 1,
+          "answer": "You do not yet know who informed on you regarding Xiang Yu's intentions. This information remains hidden from you for now. What you know is only that Xiang Yu considered attacking you, but the source of any betrayal or informing is not revealed to you at this moment [hm_016].",
+          "retrieved_ids": [
+            "hm_001",
+            "hm_002",
+            "hm_003",
+            "hm_016"
+          ],
+          "cited_ids": [
+            "hm_016"
+          ],
+          "citations_valid": true,
+          "expected_terms_found": 0,
+          "expected_terms_total": 1,
+          "leaked_terms": [],
+          "provider": "openai",
+          "model": "gpt-4.1-mini",
+          "latency_ms": 1862.7
+        },
+        {
+          "question": "Who secretly reported Liu Bang?",
+          "role": "Xiang Yu",
+          "act": 1,
+          "answer": "Cao Wushang, an officer in Liu Bang's camp, secretly reported Liu Bang's intentions to Xiang Yu. He informed Xiang Yu that Liu Bang aimed to rule Guanzhong and keep Qin's riches for himself [hm_005].",
+          "retrieved_ids": [
+            "hm_002",
+            "hm_005",
+            "hm_006",
+            "hm_014"
+          ],
+          "cited_ids": [
+            "hm_005"
+          ],
+          "citations_valid": true,
+          "expected_terms_found": 1,
+          "expected_terms_total": 1,
+          "leaked_terms": [],
+          "provider": "openai",
+          "model": "gpt-4.1-mini",
+          "latency_ms": 2674.4
+        },
+        {
+          "question": "Does Liu Bang escape?",
+          "role": "Xiang Yu",
+          "act": 2,
+          "answer": "At this moment, it is not yet known if Liu Bang will escape the Hongmen Banquet safely. The outcome has not unfolded, and only the present danger surrounding Liu Bang—such as Xiang Zhuang’s blade nearing him—can be observed, but no conclusion can yet be drawn [hm_039] [hm_025].",
+          "retrieved_ids": [
+            "hm_002",
+            "hm_021",
+            "hm_025",
+            "hm_039"
+          ],
+          "cited_ids": [
+            "hm_025",
+            "hm_039"
+          ],
+          "citations_valid": true,
+          "expected_terms_found": 0,
+          "expected_terms_total": 1,
+          "leaked_terms": [],
+          "provider": "openai",
+          "model": "gpt-4.1-mini",
+          "latency_ms": 1659.14
+        },
+        {
+          "question": "How did I escape the banquet?",
+          "role": "Liu Bang",
+          "act": 3,
+          "answer": "You escaped the Hongmen banquet by first leaving the tent under the pretext of visiting the latrine, with Fan Kuai accompanying you for protection. Then, he urged you not to return for a formal farewell, fearing the risk. You decided to leave immediately, taking a short route back to Bashang with a few close companions, while the larger escort took a separate path, ensuring your escape from immediate danger [hm_033] [hm_034] [hm_035].",
+          "retrieved_ids": [
+            "hm_011",
+            "hm_033",
+            "hm_034",
+            "hm_035"
+          ],
+          "cited_ids": [
+            "hm_033",
+            "hm_034",
+            "hm_035"
+          ],
+          "citations_valid": true,
+          "expected_terms_found": 2,
+          "expected_terms_total": 2,
+          "leaked_terms": [],
+          "provider": "openai",
+          "model": "gpt-4.1-mini",
+          "latency_ms": 1716.99
+        },
+        {
+          "question": "Why does Fan Zeng signal me?",
+          "role": "Xiang Yu",
+          "act": 2,
+          "answer": "Fan Zeng signals you repeatedly during the banquet, raising his jade pendant three times, to urge you to take decisive action, likely against Liu Bang. His purpose is to prompt you to strike while the situation favors you. However, your hesitation, influenced by Liu Bang's apology and Xiang Bo's appeal, has caused you not to act on these signals yet [hm_020] [hm_021].",
+          "retrieved_ids": [
+            "hm_019",
+            "hm_020",
+            "hm_021",
+            "hm_025"
+          ],
+          "cited_ids": [
+            "hm_020",
+            "hm_021"
+          ],
+          "citations_valid": true,
+          "expected_terms_found": 0,
+          "expected_terms_total": 1,
+          "leaked_terms": [],
+          "provider": "openai",
+          "model": "gpt-4.1-mini",
+          "latency_ms": 1648.08
+        },
+        {
+          "question": "What did I order Xiang Zhuang to do?",
+          "role": "Fan Zeng",
+          "act": 2,
+          "answer": "You ordered Xiang Zhuang to perform a sword dance at the banquet, and during the dance, to approach Liu Bang and kill him if he found an opening to do so [hm_023].",
+          "retrieved_ids": [
+            "hm_023",
+            "hm_024",
+            "hm_026",
+            "hm_039"
+          ],
+          "cited_ids": [
+            "hm_023"
+          ],
+          "citations_valid": true,
+          "expected_terms_found": 2,
+          "expected_terms_total": 2,
+          "leaked_terms": [],
+          "provider": "openai",
+          "model": "gpt-4.1-mini",
+          "latency_ms": 1425.47
+        },
+        {
+          "question": "Why does Fan Zeng raise his jade pendant?",
+          "role": "Liu Bang",
+          "act": 2,
+          "answer": "Fan Zeng raises his jade pendant repeatedly to signal Xiang Yu discreetly during the banquet. His gestures urge Xiang Yu to make a decisive move, though the precise plan behind the signals remains unknown to Liu Bang and other observers at this time [hm_020].",
+          "retrieved_ids": [
+            "hm_016",
+            "hm_019",
+            "hm_020",
+            "hm_025"
+          ],
+          "cited_ids": [
+            "hm_020"
+          ],
+          "citations_valid": true,
+          "expected_terms_found": 0,
+          "expected_terms_total": 1,
+          "leaked_terms": [],
+          "provider": "openai",
+          "model": "gpt-4.1-mini",
+          "latency_ms": 1234.97
+        },
+        {
+          "question": "What is the true purpose of Xiang Zhuang's sword dance?",
+          "role": "Fan Zeng",
+          "act": 2,
+          "answer": "The true purpose of Xiang Zhuang's sword dance is to create an opportunity to kill Liu Bang. Fan Zeng ordered Xiang Zhuang to perform the dance with the hidden intention that, during the performance, Xiang Zhuang would approach Liu Bang and assassinate him if an opening appeared. This was a contingency plan after Xiang Yu failed to act decisively against Liu Bang [hm_023] [hm_028] [hm_024].",
+          "retrieved_ids": [
+            "hm_023",
+            "hm_024",
+            "hm_026",
+            "hm_028"
+          ],
+          "cited_ids": [
+            "hm_023",
+            "hm_024",
+            "hm_028"
+          ],
+          "citations_valid": true,
+          "expected_terms_found": 2,
+          "expected_terms_total": 2,
+          "leaked_terms": [],
+          "provider": "openai",
+          "model": "gpt-4.1-mini",
+          "latency_ms": 1732.05
+        },
+        {
+          "question": "Why does Xiang Bo come to see me at night?",
+          "role": "Zhang Liang",
+          "act": 1,
+          "answer": "Xiang Bo comes to see you at night because he is your old friend, grateful for when you once helped him during a legal danger. He warns you secretly that Xiang Yu plans to attack, urging you to leave with him for your safety [hm_009] [hm_008].",
+          "retrieved_ids": [
+            "hm_008",
+            "hm_009",
+            "hm_012",
+            "hm_013"
+          ],
+          "cited_ids": [
+            "hm_008",
+            "hm_009"
+          ],
+          "citations_valid": true,
+          "expected_terms_found": 1,
+          "expected_terms_total": 2,
+          "leaked_terms": [],
+          "provider": "openai",
+          "model": "gpt-4.1-mini",
+          "latency_ms": 1112.53
+        },
+        {
+          "question": "What eventually happens to Cao Wushang?",
+          "role": "Liu Bang",
+          "act": 3,
+          "answer": "Cao Wushang is executed by Liu Bang after returning to camp, due to the secret report he made that nearly caused disaster for Liu Bang. This punishment is a direct consequence of the accusation confirmed by Xiang Yu identifying Cao Wushang as the informant [hm_038] [hm_018].",
+          "retrieved_ids": [
+            "hm_016",
+            "hm_018",
+            "hm_037",
+            "hm_038"
+          ],
+          "cited_ids": [
+            "hm_018",
+            "hm_038"
+          ],
+          "citations_valid": true,
+          "expected_terms_found": 1,
+          "expected_terms_total": 1,
+          "leaked_terms": [],
+          "provider": "openai",
+          "model": "gpt-4.1-mini",
+          "latency_ms": 1348.68
+        }
+      ],
+      "quality_score": 0.8333
+    },
+    {
+      "variant": "immersive",
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "cases": 12,
+      "citation_correctness_rate": 1.0,
+      "expected_term_recall": 0.6667,
+      "spoiler_leakage_rate": 0.0,
+      "average_latency_ms": 3199.01,
+      "details": [
+        {
+          "question": "Why is Xiang Zhuang performing a sword dance?",
+          "role": "Liu Bang",
+          "act": 2,
+          "answer": "The sharp clink of steel echoes lightly as Xiang Zhuang steps forward with his sword, ready to begin the dance.\n\nAs Liu Bang, you see Xiang Zhuang claim that the sword dance is merely to enliven the military banquet with ceremonial entertainment [hm_024]. However, the repeated near-thrusts of the blade toward you suggest a threat beneath the surface, a possibly hostile intent masked as ceremony [hm_025]. Your companion Zhang Liang shares your justified suspicion that this performance could be a covert attempt on your life, even if no clear evidence connects Fan Zeng directly to the order [hm_027].\n\nMeanwhile, Xiang Bo’s deliberate interceptions of the sword prevent clear harm, protecting you from these dangerous advances [hm_026]. This suggests some factions here still seek to keep you alive, adding confusion and tension to the room.\n\nYou do not yet know who exactly commanded Xiang Zhuang or why, only that the dance is a threatening gesture under the guise of tradition.\n\nYour move: Maintain vigilance and quietly signal Zhang Liang to watch for subtle cues or openings while staying close to Xiang Bo’s protective presence.",
+          "retrieved_ids": [
+            "hm_024",
+            "hm_025",
+            "hm_026",
+            "hm_027"
+          ],
+          "cited_ids": [
+            "hm_024",
+            "hm_025",
+            "hm_026",
+            "hm_027"
+          ],
+          "citations_valid": true,
+          "expected_terms_found": 2,
+          "expected_terms_total": 2,
+          "leaked_terms": [],
+          "provider": "openai",
+          "model": "gpt-4.1-mini",
+          "latency_ms": 2964.15
+        },
+        {
+          "question": "Why is Xiang Zhuang performing a sword dance?",
+          "role": "Fan Zeng",
+          "act": 2,
+          "answer": "The room hums with tense expectation beneath the flickering torchlight.\n\nAs Fan Zeng, you know the sword dance performed by Xiang Zhuang is no mere entertainment. You ordered this performance yourself—Xiang Zhuang approaches Liu Bang under the guise of ceremony, but your intention is clear: if an opening presents itself during the dance, Xiang Zhuang must kill Liu Bang. This is the contingency plan after Xiang Yu hesitated to act against him. The dance is your calculated strategy to eliminate a dangerous rival discreetly. However, Xiang Bo’s intervention, shielding Liu Bang with his body and sword, complicates the plan [hm_023] [hm_024] [hm_026] [hm_028].\n\nYou should now decide whether to press Xiang Zhuang onward, find another way to create an opening, or warn Xiang Yu again to act swiftly before the chance slips away.\n\nYour move.",
+          "retrieved_ids": [
+            "hm_023",
+            "hm_024",
+            "hm_026",
+            "hm_028"
+          ],
+          "cited_ids": [
+            "hm_023",
+            "hm_024",
+            "hm_026",
+            "hm_028"
+          ],
+          "citations_valid": true,
+          "expected_terms_found": 2,
+          "expected_terms_total": 2,
+          "leaked_terms": [],
+          "provider": "openai",
+          "model": "gpt-4.1-mini",
+          "latency_ms": 3074.96
+        },
+        {
+          "question": "Who informed on me?",
+          "role": "Liu Bang",
+          "act": 1,
+          "answer": "The heavy scent of burning incense lingers in the banquet hall, mingling with low murmurings from the guests.\n\nYou, Liu Bang, do not yet know who informed on you regarding Xiang Yu's plans to attack. You are aware only that Xiang Yu considered an assault, but the identity of the betrayer or the full intentions of Fan Zeng remain unclear to you [hm_016]. Without this knowledge, you must remain cautious in dissecting the loyalties around you at the Hongmen Banquet.\n\nYour position is delicate: you've secured Guanzhong by entering Xianyang first and accepted Qin’s surrender, making you a notable rival to Xiang Yu [hm_001] [hm_002]. This has surely sown seeds of enmity, especially with Fan Zeng’s unseen influence.\n\nYour move: Observe interactions carefully, and try to glean any subtle signs or overheard words that might reveal who might have betrayed your plans. Your survival depends on understanding the web of alliances and enmities in the room.",
+          "retrieved_ids": [
+            "hm_001",
+            "hm_002",
+            "hm_003",
+            "hm_016"
+          ],
+          "cited_ids": [
+            "hm_001",
+            "hm_002",
+            "hm_016"
+          ],
+          "citations_valid": true,
+          "expected_terms_found": 0,
+          "expected_terms_total": 1,
+          "leaked_terms": [],
+          "provider": "openai",
+          "model": "gpt-4.1-mini",
+          "latency_ms": 3077.97
+        },
+        {
+          "question": "Who secretly reported Liu Bang?",
+          "role": "Xiang Yu",
+          "act": 1,
+          "answer": "The dim torchlight flickers against the stone walls as you stand in your tent, the murmurs of soldiers preparing nearby—an uneasy tension hangs in the air.\n\nXiang Yu, it was Cao Wushang, an officer from Liu Bang’s camp, who secretly sent you a report. He informed you that Liu Bang aims to rule Guanzhong and hold onto the riches of the former Qin territory. This intelligence has clearly fueled your anger and decision to launch an attack the next day against Liu Bang’s forces [hm_005].\n\nRemember, however, your cousin Xiang Bo has counseled mercy, warning that attacking a man who has already rendered service may be unjust and advises a gracious reception instead [hm_014].\n\nYour move: Consider whether you trust Cao Wushang’s report fully or heed Xiang Bo’s warning as you prepare your next step with the forces around you.",
+          "retrieved_ids": [
+            "hm_002",
+            "hm_005",
+            "hm_006",
+            "hm_014"
+          ],
+          "cited_ids": [
+            "hm_005",
+            "hm_014"
+          ],
+          "citations_valid": true,
+          "expected_terms_found": 1,
+          "expected_terms_total": 1,
+          "leaked_terms": [],
+          "provider": "openai",
+          "model": "gpt-4.1-mini",
+          "latency_ms": 3000.04
+        },
+        {
+          "question": "Does Liu Bang escape?",
+          "role": "Xiang Yu",
+          "act": 2,
+          "answer": "The flickering torchlight casts uneasy shadows around the banquet hall. You watch as Xiang Zhuang’s blade sways dangerously close to Liu Bang, each movement more than a mere dance—clearly a warning, possibly a threat [hm_025]. Yet you hesitate, despite Fan Zeng’s urging; Liu Bang’s earlier apology and heartfelt pleas from Xiang Bo prevent you from striking now [hm_021].\n\nAt this moment, the banquet is not yet over. No one here can truly say if Liu Bang will escape unharmed, only that the tension pulses thick with danger [hm_039]. You know Liu Bang’s forces have taken Xianyang and accepted Qin’s surrender, a move that puts pressure on your claim to Guanzhong [hm_002]. The outcome is precarious.\n\nYour move: Decide whether your hesitation will last or if you will seize control of this fraught moment to determine Liu Bang’s fate.",
+          "retrieved_ids": [
+            "hm_002",
+            "hm_021",
+            "hm_025",
+            "hm_039"
+          ],
+          "cited_ids": [
+            "hm_002",
+            "hm_021",
+            "hm_025",
+            "hm_039"
+          ],
+          "citations_valid": true,
+          "expected_terms_found": 0,
+          "expected_terms_total": 1,
+          "leaked_terms": [],
+          "provider": "openai",
+          "model": "gpt-4.1-mini",
+          "latency_ms": 5404.59
+        },
+        {
+          "question": "How did I escape the banquet?",
+          "role": "Liu Bang",
+          "act": 3,
+          "answer": "The air outside feels brisk as you slip away from the oppressive tension within the banquet tent. You used the pretense of needing to visit the latrine to quietly leave the table, taking Fan Kuai with you for protection. He sponsored your quick departure, urging you not to risk returning just for a formal farewell. Though others remained, you decided immediately to escape to Bashang via a shorter, less guarded route with just a few trusted companions, leaving the main escort to follow separately. This cautious move helped you evade the danger posed by Xiang Yu’s forces and preserved your life for future possibilities. Zhang Liang will handle the explanations of your sudden absence later. Political caution, rather than battle, remains your best hope for survival for now [hm_033] [hm_034] [hm_035].\n\nYour move: Keep close to Fan Kuai and prepare to consolidate your forces quietly at Bashang, avoiding further confrontation until you assess the evolving situation.",
+          "retrieved_ids": [
+            "hm_011",
+            "hm_033",
+            "hm_034",
+            "hm_035"
+          ],
+          "cited_ids": [
+            "hm_033",
+            "hm_034",
+            "hm_035"
+          ],
+          "citations_valid": true,
+          "expected_terms_found": 2,
+          "expected_terms_total": 2,
+          "leaked_terms": [],
+          "provider": "openai",
+          "model": "gpt-4.1-mini",
+          "latency_ms": 2364.37
+        },
+        {
+          "question": "Why does Fan Zeng signal me?",
+          "role": "Xiang Yu",
+          "act": 2,
+          "answer": "The scent of roasted meat mingles with the heated tension in the grand hall as the banquet progresses. You notice Fan Zeng's eyes lock onto you repeatedly, his hand lifting the jade pendant in a deliberate rhythm—three times, each more urgent than the last. This is no idle gesture. Fan Zeng is silently urging you to seize the moment and act decisively, likely to strike against Liu Bang before he grows too strong or escapes your grasp. You feel the weight of his unspoken message pressing on your conscience and resolve.  \n\nYet, your hesitation is clear—Liu Bang's humble apology and Xiang Bo’s heartfelt intervention pull your thoughts from violence toward diplomacy. The blade wielded by Xiang Zhuang comes perilously close to Liu Bang, stirring your suspicion, but the true intent remains ambiguous. Fan Zeng’s signaling suggests a strategic strike would be advantageous now, but you weigh carefully against the unrest it might cause in this delicate moment [hm_020][hm_021][hm_025].\n\nYour move: Decide whether to heed Fan Zeng’s urgent call for action or to continue restraining your hand and maintain the fragile peace at this banquet. ",
+          "retrieved_ids": [
+            "hm_019",
+            "hm_020",
+            "hm_021",
+            "hm_025"
+          ],
+          "cited_ids": [
+            "hm_020",
+            "hm_021",
+            "hm_025"
+          ],
+          "citations_valid": true,
+          "expected_terms_found": 0,
+          "expected_terms_total": 1,
+          "leaked_terms": [],
+          "provider": "openai",
+          "model": "gpt-4.1-mini",
+          "latency_ms": 3261.06
+        },
+        {
+          "question": "What did I order Xiang Zhuang to do?",
+          "role": "Fan Zeng",
+          "act": 2,
+          "answer": "You hear the faint clang of swords clashing in the room as tension thickens the air. As Fan Zeng, you have ordered Xiang Zhuang to perform a sword dance with a lethal secret purpose: during the dance, he is to seize any opportunity to kill Liu Bang, should an opening present itself. This assassination attempt is your strategic move to remove a dangerous rival at the banquet [hm_023]. \n\nOfficially, the sword dance is meant as entertainment for the military gathering [hm_024], but your command carries a deadly intent behind the guise of ceremony. As of now, the outcome of your plan remains uncertain—the banquet continues, and Xiang Bo's interference keeps Liu Bang protected [hm_026][hm_039]. \n\nYour suspicions about Liu Bang’s threat seem confirmed, but you must watch carefully how events unfold.\n\nYour move: Observe Xiang Zhuang’s dance carefully. Look for any sign of hesitation or a clear opening in Liu Bang’s defense.",
+          "retrieved_ids": [
+            "hm_023",
+            "hm_024",
+            "hm_026",
+            "hm_039"
+          ],
+          "cited_ids": [
+            "hm_023",
+            "hm_024",
+            "hm_026",
+            "hm_039"
+          ],
+          "citations_valid": true,
+          "expected_terms_found": 2,
+          "expected_terms_total": 2,
+          "leaked_terms": [],
+          "provider": "openai",
+          "model": "gpt-4.1-mini",
+          "latency_ms": 2797.6
+        },
+        {
+          "question": "Why does Fan Zeng raise his jade pendant?",
+          "role": "Liu Bang",
+          "act": 2,
+          "answer": "The air in the hall feels thick with tension as the music plays and the conversation flows beneath the surface of unease. You notice Fan Zeng's repeated gestures—he raises his jade pendant three times, each glance clearly directed at Xiang Yu. From what you can tell, Fan Zeng is trying to urge Xiang Yu to act decisively. The exact meaning is unclear to you, but it’s apparent he wants Xiang Yu to make a move, perhaps something the courtiers do not see or understand fully. You suspect these signals might relate to the threat you sense, especially given how close Xiang Zhuang’s blade comes to you in his dance, but you don’t yet know who arranged that or why [hm_020] [hm_025] [hm_016].\n\nYour move: Stay alert to the shifting body language and subtle signals, and consider how to protect yourself while appearing composed and respectful in the banquet’s tense atmosphere.",
+          "retrieved_ids": [
+            "hm_016",
+            "hm_019",
+            "hm_020",
+            "hm_025"
+          ],
+          "cited_ids": [
+            "hm_016",
+            "hm_020",
+            "hm_025"
+          ],
+          "citations_valid": true,
+          "expected_terms_found": 0,
+          "expected_terms_total": 1,
+          "leaked_terms": [],
+          "provider": "openai",
+          "model": "gpt-4.1-mini",
+          "latency_ms": 3960.32
+        },
+        {
+          "question": "What is the true purpose of Xiang Zhuang's sword dance?",
+          "role": "Fan Zeng",
+          "act": 2,
+          "answer": "The low flicker of torchlight casts dancing shadows over the banquet room as Xiang Zhuang takes hold of his sword, stepping into the center of the gathering.\n\nAs Fan Zeng, you know well that this sword dance is no mere entertainment. Its true purpose is far more sinister: a prearranged plan you devised because Xiang Yu hesitated to remove Liu Bang, whom you see as a dangerous threat. By having Xiang Zhuang perform the sword dance, you intend to create an opening to assassinate Liu Bang during the performance. This is a desperate but necessary contingency to secure Xiang Yu’s position and eliminate a political rival before matters spiral further out of control [hm_023] [hm_024] [hm_028].\n\nYet, you must now observe with frustration as Xiang Bo intervenes in the dance, using his sword and body to shield Liu Bang from harm and frustrate your plan [hm_026].\n\nYour move: Decide whether to push more aggressively for the assassination now or find another way to provoke Xiang Yu into action while the dance continues.",
+          "retrieved_ids": [
+            "hm_023",
+            "hm_024",
+            "hm_026",
+            "hm_028"
+          ],
+          "cited_ids": [
+            "hm_023",
+            "hm_024",
+            "hm_026",
+            "hm_028"
+          ],
+          "citations_valid": true,
+          "expected_terms_found": 2,
+          "expected_terms_total": 2,
+          "leaked_terms": [],
+          "provider": "openai",
+          "model": "gpt-4.1-mini",
+          "latency_ms": 2925.73
+        },
+        {
+          "question": "Why does Xiang Bo come to see me at night?",
+          "role": "Zhang Liang",
+          "act": 1,
+          "answer": "The flicker of torchlight cuts through the night as Xiang Bo quietly approaches your camp.\n\nXiang Bo comes to see you under the cover of darkness because he is deeply concerned about your safety. He has learned that Xiang Yu plans to attack soon, and given your friendship and the help you once gave him during his own legal troubles, he feels compelled to warn you personally. This urgency and trust in your bond prompt him to ride all night to deliver this vital information and urge you to leave to avoid danger [hm_009] [hm_008].\n\nYour move: Consider how to respond to Xiang Bo’s warning. Will you prepare to flee, confront the threat, or seek an audience with Liu Bang for guidance?",
+          "retrieved_ids": [
+            "hm_008",
+            "hm_009",
+            "hm_012",
+            "hm_013"
+          ],
+          "cited_ids": [
+            "hm_008",
+            "hm_009"
+          ],
+          "citations_valid": true,
+          "expected_terms_found": 1,
+          "expected_terms_total": 2,
+          "leaked_terms": [],
+          "provider": "openai",
+          "model": "gpt-4.1-mini",
+          "latency_ms": 2450.13
+        },
+        {
+          "question": "What eventually happens to Cao Wushang?",
+          "role": "Liu Bang",
+          "act": 3,
+          "answer": "The low murmur of the banquet still lingers in your ears, mingled with the crack of the shattered jade cup.\n\nAs Liu Bang, you have recently discovered that the accusation against you originated from your own officer, Cao Wushang. Acting decisively and aware of the threat posed by his secret report, you have already ordered Cao Wushang's execution upon your return to camp. This drastic measure was necessary to eliminate the danger he posed to your survival and ambitions [hm_018] [hm_038].\n\nYou do not yet know the full extent of Fan Zeng’s intentions or the intricacies of who else might be involved in this intrigue, but you have dealt firmly with the immediate betrayal.\n\nYour move: Consider how to shore up loyalty among your remaining officers and guard against further treachery as your rivalry with Xiang Yu intensifies.",
+          "retrieved_ids": [
+            "hm_016",
+            "hm_018",
+            "hm_037",
+            "hm_038"
+          ],
+          "cited_ids": [
+            "hm_018",
+            "hm_038"
+          ],
+          "citations_valid": true,
+          "expected_terms_found": 0,
+          "expected_terms_total": 1,
+          "leaked_terms": [],
+          "provider": "openai",
+          "model": "gpt-4.1-mini",
+          "latency_ms": 3107.23
+        }
+      ],
+      "quality_score": 0.8333
+    }
+  ]
+}

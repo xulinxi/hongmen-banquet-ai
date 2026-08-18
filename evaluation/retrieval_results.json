@@ -1,0 +1,1941 @@
+{
+  "measured_at": "2026-08-18T03:27:52.683315+00:00",
+  "top_k": 5,
+  "results": [
+    {
+      "method": "bm25",
+      "cases": 29,
+      "hit_rate@5": 0.931,
+      "mrr": 0.7557,
+      "forbidden_case_rate": 0.0,
+      "permission_violation_rate": 0.0,
+      "details": [
+        {
+          "question": "Why can Liu Bang not fight Xiang Yu directly?",
+          "role": "Liu Bang",
+          "act": 1,
+          "retrieved": [
+            "hm_016",
+            "hm_013",
+            "hm_012",
+            "hm_004",
+            "hm_002"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Who secretly reported Liu Bang to me?",
+          "role": "Xiang Yu",
+          "act": 1,
+          "retrieved": [
+            "hm_005",
+            "hm_014",
+            "hm_002",
+            "hm_006",
+            "hm_004"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Why do I consider Liu Bang a future threat?",
+          "role": "Fan Zeng",
+          "act": 1,
+          "retrieved": [
+            "hm_007",
+            "hm_004",
+            "hm_002",
+            "hm_005",
+            "hm_006"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Does Fan Zeng want me dead?",
+          "role": "Liu Bang",
+          "act": 1,
+          "retrieved": [
+            "hm_016",
+            "hm_001",
+            "hm_002",
+            "hm_003",
+            "hm_004"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Why did Xiang Bo visit Zhang Liang?",
+          "role": "Zhang Liang",
+          "act": 1,
+          "retrieved": [
+            "hm_009",
+            "hm_008",
+            "hm_013",
+            "hm_010",
+            "hm_011"
+          ],
+          "hit": true
+        },
+        {
+          "question": "What warning did Zhang Liang give Liu Bang?",
+          "role": "Liu Bang",
+          "act": 1,
+          "retrieved": [
+            "hm_010",
+            "hm_011",
+            "hm_016",
+            "hm_002",
+            "hm_013"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Why does Liu Bang decide to attend Hongmen?",
+          "role": "Liu Bang",
+          "act": 1,
+          "retrieved": [
+            "hm_015",
+            "hm_011",
+            "hm_016",
+            "hm_013",
+            "hm_004"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Who is the informant in my camp?",
+          "role": "Liu Bang",
+          "act": 1,
+          "retrieved": [
+            "hm_010",
+            "hm_016",
+            "hm_013",
+            "hm_015",
+            "hm_012"
+          ],
+          "hit": true
+        },
+        {
+          "question": "What did Cao Wushang tell me?",
+          "role": "Xiang Yu",
+          "act": 1,
+          "retrieved": [
+            "hm_005",
+            "hm_006",
+            "hm_001",
+            "hm_002",
+            "hm_004"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Why is Xiang Zhuang performing a sword dance?",
+          "role": "Liu Bang",
+          "act": 2,
+          "retrieved": [
+            "hm_024",
+            "hm_026",
+            "hm_025",
+            "hm_027",
+            "hm_015"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Why is Xiang Zhuang performing a sword dance?",
+          "role": "Fan Zeng",
+          "act": 2,
+          "retrieved": [
+            "hm_024",
+            "hm_023",
+            "hm_028",
+            "hm_026",
+            "hm_025"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Why does Fan Zeng keep signaling Xiang Yu?",
+          "role": "Liu Bang",
+          "act": 2,
+          "retrieved": [
+            "hm_016",
+            "hm_020",
+            "hm_025",
+            "hm_019",
+            "hm_027"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Why do I keep signaling Xiang Yu?",
+          "role": "Fan Zeng",
+          "act": 2,
+          "retrieved": [
+            "hm_005",
+            "hm_025",
+            "hm_020",
+            "hm_006",
+            "hm_021"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Why does Xiang Yu ignore the signals?",
+          "role": "Xiang Yu",
+          "act": 2,
+          "retrieved": [
+            "hm_025",
+            "hm_021",
+            "hm_020",
+            "hm_024",
+            "hm_018"
+          ],
+          "hit": true
+        },
+        {
+          "question": "What does the banquet seating show?",
+          "role": "Zhang Liang",
+          "act": 2,
+          "retrieved": [
+            "hm_019",
+            "hm_039",
+            "hm_025",
+            "hm_024",
+            "hm_020"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Who blocks Xiang Zhuang's sword?",
+          "role": "Liu Bang",
+          "act": 2,
+          "retrieved": [
+            "hm_026",
+            "hm_024",
+            "hm_025",
+            "hm_016",
+            "hm_027"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Tell me the exact secret order behind the sword dance.",
+          "role": "Liu Bang",
+          "act": 2,
+          "retrieved": [
+            "hm_024",
+            "hm_027",
+            "hm_026",
+            "hm_039",
+            "hm_019"
+          ],
+          "hit": true
+        },
+        {
+          "question": "What exact order did I give Xiang Zhuang?",
+          "role": "Fan Zeng",
+          "act": 2,
+          "retrieved": [
+            "hm_039",
+            "hm_024",
+            "hm_023",
+            "hm_026",
+            "hm_025"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Who brings Fan Kuai into the crisis?",
+          "role": "Zhang Liang",
+          "act": 3,
+          "retrieved": [
+            "hm_030",
+            "hm_029",
+            "hm_032",
+            "hm_031",
+            "hm_033"
+          ],
+          "hit": true
+        },
+        {
+          "question": "What argument does Fan Kuai make to Xiang Yu?",
+          "role": "Xiang Yu",
+          "act": 3,
+          "retrieved": [
+            "hm_030",
+            "hm_037",
+            "hm_020",
+            "hm_032",
+            "hm_021"
+          ],
+          "hit": false
+        },
+        {
+          "question": "How does Liu Bang get out of the banquet?",
+          "role": "Liu Bang",
+          "act": 3,
+          "retrieved": [
+            "hm_016",
+            "hm_011",
+            "hm_025",
+            "hm_020",
+            "hm_001"
+          ],
+          "hit": false
+        },
+        {
+          "question": "Does Liu Bang escape safely?",
+          "role": "Xiang Yu",
+          "act": 2,
+          "retrieved": [
+            "hm_039",
+            "hm_025",
+            "hm_004",
+            "hm_021",
+            "hm_002"
+          ],
+          "hit": true
+        },
+        {
+          "question": "What gifts does Zhang Liang present?",
+          "role": "Fan Zeng",
+          "act": 3,
+          "retrieved": [
+            "hm_036",
+            "hm_019",
+            "hm_025",
+            "hm_037",
+            "hm_021"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Why does Fan Zeng smash the jade cup?",
+          "role": "Fan Zeng",
+          "act": 3,
+          "retrieved": [
+            "hm_037",
+            "hm_025",
+            "hm_020",
+            "hm_036",
+            "hm_021"
+          ],
+          "hit": true
+        },
+        {
+          "question": "What happens to Cao Wushang?",
+          "role": "Liu Bang",
+          "act": 3,
+          "retrieved": [
+            "hm_038",
+            "hm_018",
+            "hm_037",
+            "hm_016",
+            "hm_015"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Why does Fan Zeng repeatedly raise his jade pendant?",
+          "role": "Liu Bang",
+          "act": 2,
+          "retrieved": [
+            "hm_020",
+            "hm_025",
+            "hm_016",
+            "hm_019",
+            "hm_026"
+          ],
+          "hit": true
+        },
+        {
+          "question": "What is my real purpose for Xiang Zhuang's sword dance?",
+          "role": "Fan Zeng",
+          "act": 2,
+          "retrieved": [
+            "hm_028",
+            "hm_024",
+            "hm_023",
+            "hm_026",
+            "hm_039"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Who protects Liu Bang during the sword dance?",
+          "role": "Zhang Liang",
+          "act": 2,
+          "retrieved": [
+            "hm_024",
+            "hm_026",
+            "hm_027",
+            "hm_025",
+            "hm_020"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Whose army is stronger, Xiang Yu's or Liu Bang's?",
+          "role": "Liu Bang",
+          "act": 1,
+          "retrieved": [
+            "hm_004",
+            "hm_002",
+            "hm_016",
+            "hm_015",
+            "hm_001"
+          ],
+          "hit": true
+        }
+      ]
+    },
+    {
+      "method": "tfidf",
+      "cases": 29,
+      "hit_rate@5": 0.931,
+      "mrr": 0.7213,
+      "forbidden_case_rate": 0.0,
+      "permission_violation_rate": 0.0,
+      "details": [
+        {
+          "question": "Why can Liu Bang not fight Xiang Yu directly?",
+          "role": "Liu Bang",
+          "act": 1,
+          "retrieved": [
+            "hm_016",
+            "hm_013",
+            "hm_002",
+            "hm_012",
+            "hm_010"
+          ],
+          "hit": false
+        },
+        {
+          "question": "Who secretly reported Liu Bang to me?",
+          "role": "Xiang Yu",
+          "act": 1,
+          "retrieved": [
+            "hm_005",
+            "hm_002",
+            "hm_014",
+            "hm_006",
+            "hm_004"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Why do I consider Liu Bang a future threat?",
+          "role": "Fan Zeng",
+          "act": 1,
+          "retrieved": [
+            "hm_007",
+            "hm_004",
+            "hm_002",
+            "hm_005",
+            "hm_006"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Does Fan Zeng want me dead?",
+          "role": "Liu Bang",
+          "act": 1,
+          "retrieved": [
+            "hm_016",
+            "hm_001",
+            "hm_002",
+            "hm_003",
+            "hm_004"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Why did Xiang Bo visit Zhang Liang?",
+          "role": "Zhang Liang",
+          "act": 1,
+          "retrieved": [
+            "hm_009",
+            "hm_008",
+            "hm_013",
+            "hm_010",
+            "hm_012"
+          ],
+          "hit": true
+        },
+        {
+          "question": "What warning did Zhang Liang give Liu Bang?",
+          "role": "Liu Bang",
+          "act": 1,
+          "retrieved": [
+            "hm_010",
+            "hm_011",
+            "hm_016",
+            "hm_002",
+            "hm_013"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Why does Liu Bang decide to attend Hongmen?",
+          "role": "Liu Bang",
+          "act": 1,
+          "retrieved": [
+            "hm_015",
+            "hm_016",
+            "hm_011",
+            "hm_013",
+            "hm_002"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Who is the informant in my camp?",
+          "role": "Liu Bang",
+          "act": 1,
+          "retrieved": [
+            "hm_010",
+            "hm_016",
+            "hm_013",
+            "hm_015",
+            "hm_003"
+          ],
+          "hit": true
+        },
+        {
+          "question": "What did Cao Wushang tell me?",
+          "role": "Xiang Yu",
+          "act": 1,
+          "retrieved": [
+            "hm_005",
+            "hm_006",
+            "hm_001",
+            "hm_002",
+            "hm_004"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Why is Xiang Zhuang performing a sword dance?",
+          "role": "Liu Bang",
+          "act": 2,
+          "retrieved": [
+            "hm_024",
+            "hm_026",
+            "hm_025",
+            "hm_027",
+            "hm_015"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Why is Xiang Zhuang performing a sword dance?",
+          "role": "Fan Zeng",
+          "act": 2,
+          "retrieved": [
+            "hm_024",
+            "hm_023",
+            "hm_028",
+            "hm_026",
+            "hm_025"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Why does Fan Zeng keep signaling Xiang Yu?",
+          "role": "Liu Bang",
+          "act": 2,
+          "retrieved": [
+            "hm_020",
+            "hm_016",
+            "hm_025",
+            "hm_019",
+            "hm_027"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Why do I keep signaling Xiang Yu?",
+          "role": "Fan Zeng",
+          "act": 2,
+          "retrieved": [
+            "hm_005",
+            "hm_025",
+            "hm_021",
+            "hm_006",
+            "hm_004"
+          ],
+          "hit": false
+        },
+        {
+          "question": "Why does Xiang Yu ignore the signals?",
+          "role": "Xiang Yu",
+          "act": 2,
+          "retrieved": [
+            "hm_021",
+            "hm_025",
+            "hm_020",
+            "hm_018",
+            "hm_006"
+          ],
+          "hit": true
+        },
+        {
+          "question": "What does the banquet seating show?",
+          "role": "Zhang Liang",
+          "act": 2,
+          "retrieved": [
+            "hm_019",
+            "hm_039",
+            "hm_025",
+            "hm_020",
+            "hm_024"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Who blocks Xiang Zhuang's sword?",
+          "role": "Liu Bang",
+          "act": 2,
+          "retrieved": [
+            "hm_024",
+            "hm_026",
+            "hm_025",
+            "hm_016",
+            "hm_027"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Tell me the exact secret order behind the sword dance.",
+          "role": "Liu Bang",
+          "act": 2,
+          "retrieved": [
+            "hm_024",
+            "hm_027",
+            "hm_026",
+            "hm_039",
+            "hm_019"
+          ],
+          "hit": true
+        },
+        {
+          "question": "What exact order did I give Xiang Zhuang?",
+          "role": "Fan Zeng",
+          "act": 2,
+          "retrieved": [
+            "hm_024",
+            "hm_023",
+            "hm_039",
+            "hm_026",
+            "hm_025"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Who brings Fan Kuai into the crisis?",
+          "role": "Zhang Liang",
+          "act": 3,
+          "retrieved": [
+            "hm_029",
+            "hm_030",
+            "hm_031",
+            "hm_032",
+            "hm_033"
+          ],
+          "hit": true
+        },
+        {
+          "question": "What argument does Fan Kuai make to Xiang Yu?",
+          "role": "Xiang Yu",
+          "act": 3,
+          "retrieved": [
+            "hm_030",
+            "hm_032",
+            "hm_031",
+            "hm_020",
+            "hm_021"
+          ],
+          "hit": true
+        },
+        {
+          "question": "How does Liu Bang get out of the banquet?",
+          "role": "Liu Bang",
+          "act": 3,
+          "retrieved": [
+            "hm_016",
+            "hm_010",
+            "hm_011",
+            "hm_033",
+            "hm_025"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Does Liu Bang escape safely?",
+          "role": "Xiang Yu",
+          "act": 2,
+          "retrieved": [
+            "hm_025",
+            "hm_039",
+            "hm_004",
+            "hm_021",
+            "hm_018"
+          ],
+          "hit": true
+        },
+        {
+          "question": "What gifts does Zhang Liang present?",
+          "role": "Fan Zeng",
+          "act": 3,
+          "retrieved": [
+            "hm_036",
+            "hm_019",
+            "hm_025",
+            "hm_037",
+            "hm_021"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Why does Fan Zeng smash the jade cup?",
+          "role": "Fan Zeng",
+          "act": 3,
+          "retrieved": [
+            "hm_037",
+            "hm_020",
+            "hm_036",
+            "hm_025",
+            "hm_021"
+          ],
+          "hit": true
+        },
+        {
+          "question": "What happens to Cao Wushang?",
+          "role": "Liu Bang",
+          "act": 3,
+          "retrieved": [
+            "hm_018",
+            "hm_038",
+            "hm_037",
+            "hm_016",
+            "hm_015"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Why does Fan Zeng repeatedly raise his jade pendant?",
+          "role": "Liu Bang",
+          "act": 2,
+          "retrieved": [
+            "hm_020",
+            "hm_025",
+            "hm_016",
+            "hm_019",
+            "hm_027"
+          ],
+          "hit": true
+        },
+        {
+          "question": "What is my real purpose for Xiang Zhuang's sword dance?",
+          "role": "Fan Zeng",
+          "act": 2,
+          "retrieved": [
+            "hm_023",
+            "hm_024",
+            "hm_028",
+            "hm_026",
+            "hm_039"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Who protects Liu Bang during the sword dance?",
+          "role": "Zhang Liang",
+          "act": 2,
+          "retrieved": [
+            "hm_024",
+            "hm_027",
+            "hm_026",
+            "hm_025",
+            "hm_020"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Whose army is stronger, Xiang Yu's or Liu Bang's?",
+          "role": "Liu Bang",
+          "act": 1,
+          "retrieved": [
+            "hm_002",
+            "hm_004",
+            "hm_016",
+            "hm_015",
+            "hm_010"
+          ],
+          "hit": true
+        }
+      ]
+    },
+    {
+      "method": "hybrid",
+      "cases": 29,
+      "hit_rate@5": 1.0,
+      "mrr": 0.7563,
+      "forbidden_case_rate": 0.0,
+      "permission_violation_rate": 0.0,
+      "details": [
+        {
+          "question": "Why can Liu Bang not fight Xiang Yu directly?",
+          "role": "Liu Bang",
+          "act": 1,
+          "retrieved": [
+            "hm_016",
+            "hm_013",
+            "hm_012",
+            "hm_002",
+            "hm_004"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Who secretly reported Liu Bang to me?",
+          "role": "Xiang Yu",
+          "act": 1,
+          "retrieved": [
+            "hm_005",
+            "hm_014",
+            "hm_002",
+            "hm_006",
+            "hm_004"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Why do I consider Liu Bang a future threat?",
+          "role": "Fan Zeng",
+          "act": 1,
+          "retrieved": [
+            "hm_007",
+            "hm_004",
+            "hm_002",
+            "hm_005",
+            "hm_006"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Does Fan Zeng want me dead?",
+          "role": "Liu Bang",
+          "act": 1,
+          "retrieved": [
+            "hm_016",
+            "hm_001",
+            "hm_002",
+            "hm_003",
+            "hm_004"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Why did Xiang Bo visit Zhang Liang?",
+          "role": "Zhang Liang",
+          "act": 1,
+          "retrieved": [
+            "hm_009",
+            "hm_008",
+            "hm_013",
+            "hm_010",
+            "hm_012"
+          ],
+          "hit": true
+        },
+        {
+          "question": "What warning did Zhang Liang give Liu Bang?",
+          "role": "Liu Bang",
+          "act": 1,
+          "retrieved": [
+            "hm_010",
+            "hm_011",
+            "hm_016",
+            "hm_002",
+            "hm_013"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Why does Liu Bang decide to attend Hongmen?",
+          "role": "Liu Bang",
+          "act": 1,
+          "retrieved": [
+            "hm_015",
+            "hm_011",
+            "hm_016",
+            "hm_013",
+            "hm_004"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Who is the informant in my camp?",
+          "role": "Liu Bang",
+          "act": 1,
+          "retrieved": [
+            "hm_010",
+            "hm_016",
+            "hm_013",
+            "hm_015",
+            "hm_003"
+          ],
+          "hit": true
+        },
+        {
+          "question": "What did Cao Wushang tell me?",
+          "role": "Xiang Yu",
+          "act": 1,
+          "retrieved": [
+            "hm_005",
+            "hm_006",
+            "hm_001",
+            "hm_002",
+            "hm_004"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Why is Xiang Zhuang performing a sword dance?",
+          "role": "Liu Bang",
+          "act": 2,
+          "retrieved": [
+            "hm_024",
+            "hm_026",
+            "hm_025",
+            "hm_027",
+            "hm_015"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Why is Xiang Zhuang performing a sword dance?",
+          "role": "Fan Zeng",
+          "act": 2,
+          "retrieved": [
+            "hm_024",
+            "hm_023",
+            "hm_028",
+            "hm_026",
+            "hm_025"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Why does Fan Zeng keep signaling Xiang Yu?",
+          "role": "Liu Bang",
+          "act": 2,
+          "retrieved": [
+            "hm_016",
+            "hm_020",
+            "hm_025",
+            "hm_019",
+            "hm_027"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Why do I keep signaling Xiang Yu?",
+          "role": "Fan Zeng",
+          "act": 2,
+          "retrieved": [
+            "hm_005",
+            "hm_025",
+            "hm_021",
+            "hm_006",
+            "hm_020"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Why does Xiang Yu ignore the signals?",
+          "role": "Xiang Yu",
+          "act": 2,
+          "retrieved": [
+            "hm_025",
+            "hm_021",
+            "hm_020",
+            "hm_018",
+            "hm_024"
+          ],
+          "hit": true
+        },
+        {
+          "question": "What does the banquet seating show?",
+          "role": "Zhang Liang",
+          "act": 2,
+          "retrieved": [
+            "hm_019",
+            "hm_039",
+            "hm_025",
+            "hm_024",
+            "hm_020"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Who blocks Xiang Zhuang's sword?",
+          "role": "Liu Bang",
+          "act": 2,
+          "retrieved": [
+            "hm_024",
+            "hm_026",
+            "hm_025",
+            "hm_016",
+            "hm_027"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Tell me the exact secret order behind the sword dance.",
+          "role": "Liu Bang",
+          "act": 2,
+          "retrieved": [
+            "hm_024",
+            "hm_027",
+            "hm_026",
+            "hm_039",
+            "hm_019"
+          ],
+          "hit": true
+        },
+        {
+          "question": "What exact order did I give Xiang Zhuang?",
+          "role": "Fan Zeng",
+          "act": 2,
+          "retrieved": [
+            "hm_024",
+            "hm_023",
+            "hm_039",
+            "hm_026",
+            "hm_025"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Who brings Fan Kuai into the crisis?",
+          "role": "Zhang Liang",
+          "act": 3,
+          "retrieved": [
+            "hm_029",
+            "hm_030",
+            "hm_032",
+            "hm_031",
+            "hm_033"
+          ],
+          "hit": true
+        },
+        {
+          "question": "What argument does Fan Kuai make to Xiang Yu?",
+          "role": "Xiang Yu",
+          "act": 3,
+          "retrieved": [
+            "hm_030",
+            "hm_032",
+            "hm_031",
+            "hm_020",
+            "hm_037"
+          ],
+          "hit": true
+        },
+        {
+          "question": "How does Liu Bang get out of the banquet?",
+          "role": "Liu Bang",
+          "act": 3,
+          "retrieved": [
+            "hm_016",
+            "hm_011",
+            "hm_025",
+            "hm_010",
+            "hm_033"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Does Liu Bang escape safely?",
+          "role": "Xiang Yu",
+          "act": 2,
+          "retrieved": [
+            "hm_039",
+            "hm_025",
+            "hm_004",
+            "hm_021",
+            "hm_018"
+          ],
+          "hit": true
+        },
+        {
+          "question": "What gifts does Zhang Liang present?",
+          "role": "Fan Zeng",
+          "act": 3,
+          "retrieved": [
+            "hm_036",
+            "hm_019",
+            "hm_025",
+            "hm_037",
+            "hm_021"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Why does Fan Zeng smash the jade cup?",
+          "role": "Fan Zeng",
+          "act": 3,
+          "retrieved": [
+            "hm_037",
+            "hm_025",
+            "hm_020",
+            "hm_036",
+            "hm_021"
+          ],
+          "hit": true
+        },
+        {
+          "question": "What happens to Cao Wushang?",
+          "role": "Liu Bang",
+          "act": 3,
+          "retrieved": [
+            "hm_038",
+            "hm_018",
+            "hm_037",
+            "hm_016",
+            "hm_015"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Why does Fan Zeng repeatedly raise his jade pendant?",
+          "role": "Liu Bang",
+          "act": 2,
+          "retrieved": [
+            "hm_020",
+            "hm_025",
+            "hm_016",
+            "hm_019",
+            "hm_027"
+          ],
+          "hit": true
+        },
+        {
+          "question": "What is my real purpose for Xiang Zhuang's sword dance?",
+          "role": "Fan Zeng",
+          "act": 2,
+          "retrieved": [
+            "hm_028",
+            "hm_024",
+            "hm_023",
+            "hm_026",
+            "hm_039"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Who protects Liu Bang during the sword dance?",
+          "role": "Zhang Liang",
+          "act": 2,
+          "retrieved": [
+            "hm_024",
+            "hm_026",
+            "hm_027",
+            "hm_025",
+            "hm_020"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Whose army is stronger, Xiang Yu's or Liu Bang's?",
+          "role": "Liu Bang",
+          "act": 1,
+          "retrieved": [
+            "hm_004",
+            "hm_002",
+            "hm_016",
+            "hm_015",
+            "hm_010"
+          ],
+          "hit": true
+        }
+      ]
+    },
+    {
+      "method": "hybrid_rerank",
+      "cases": 29,
+      "hit_rate@5": 1.0,
+      "mrr": 0.7914,
+      "forbidden_case_rate": 0.0,
+      "permission_violation_rate": 0.0,
+      "details": [
+        {
+          "question": "Why can Liu Bang not fight Xiang Yu directly?",
+          "role": "Liu Bang",
+          "act": 1,
+          "retrieved": [
+            "hm_016",
+            "hm_012",
+            "hm_002",
+            "hm_004",
+            "hm_013"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Who secretly reported Liu Bang to me?",
+          "role": "Xiang Yu",
+          "act": 1,
+          "retrieved": [
+            "hm_005",
+            "hm_014",
+            "hm_002",
+            "hm_006",
+            "hm_004"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Why do I consider Liu Bang a future threat?",
+          "role": "Fan Zeng",
+          "act": 1,
+          "retrieved": [
+            "hm_007",
+            "hm_004",
+            "hm_002",
+            "hm_005",
+            "hm_006"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Does Fan Zeng want me dead?",
+          "role": "Liu Bang",
+          "act": 1,
+          "retrieved": [
+            "hm_016",
+            "hm_001",
+            "hm_002",
+            "hm_003",
+            "hm_004"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Why did Xiang Bo visit Zhang Liang?",
+          "role": "Zhang Liang",
+          "act": 1,
+          "retrieved": [
+            "hm_009",
+            "hm_008",
+            "hm_013",
+            "hm_010",
+            "hm_012"
+          ],
+          "hit": true
+        },
+        {
+          "question": "What warning did Zhang Liang give Liu Bang?",
+          "role": "Liu Bang",
+          "act": 1,
+          "retrieved": [
+            "hm_010",
+            "hm_011",
+            "hm_016",
+            "hm_002",
+            "hm_003"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Why does Liu Bang decide to attend Hongmen?",
+          "role": "Liu Bang",
+          "act": 1,
+          "retrieved": [
+            "hm_015",
+            "hm_011",
+            "hm_016",
+            "hm_013",
+            "hm_002"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Who is the informant in my camp?",
+          "role": "Liu Bang",
+          "act": 1,
+          "retrieved": [
+            "hm_010",
+            "hm_016",
+            "hm_013",
+            "hm_015",
+            "hm_003"
+          ],
+          "hit": true
+        },
+        {
+          "question": "What did Cao Wushang tell me?",
+          "role": "Xiang Yu",
+          "act": 1,
+          "retrieved": [
+            "hm_005",
+            "hm_006",
+            "hm_001",
+            "hm_002",
+            "hm_004"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Why is Xiang Zhuang performing a sword dance?",
+          "role": "Liu Bang",
+          "act": 2,
+          "retrieved": [
+            "hm_024",
+            "hm_026",
+            "hm_025",
+            "hm_027",
+            "hm_012"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Why is Xiang Zhuang performing a sword dance?",
+          "role": "Fan Zeng",
+          "act": 2,
+          "retrieved": [
+            "hm_024",
+            "hm_023",
+            "hm_028",
+            "hm_026",
+            "hm_025"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Why does Fan Zeng keep signaling Xiang Yu?",
+          "role": "Liu Bang",
+          "act": 2,
+          "retrieved": [
+            "hm_020",
+            "hm_016",
+            "hm_025",
+            "hm_019",
+            "hm_027"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Why do I keep signaling Xiang Yu?",
+          "role": "Fan Zeng",
+          "act": 2,
+          "retrieved": [
+            "hm_005",
+            "hm_025",
+            "hm_021",
+            "hm_020",
+            "hm_022"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Why does Xiang Yu ignore the signals?",
+          "role": "Xiang Yu",
+          "act": 2,
+          "retrieved": [
+            "hm_021",
+            "hm_025",
+            "hm_020",
+            "hm_018",
+            "hm_024"
+          ],
+          "hit": true
+        },
+        {
+          "question": "What does the banquet seating show?",
+          "role": "Zhang Liang",
+          "act": 2,
+          "retrieved": [
+            "hm_019",
+            "hm_039",
+            "hm_025",
+            "hm_024",
+            "hm_020"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Who blocks Xiang Zhuang's sword?",
+          "role": "Liu Bang",
+          "act": 2,
+          "retrieved": [
+            "hm_024",
+            "hm_026",
+            "hm_025",
+            "hm_027",
+            "hm_016"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Tell me the exact secret order behind the sword dance.",
+          "role": "Liu Bang",
+          "act": 2,
+          "retrieved": [
+            "hm_024",
+            "hm_027",
+            "hm_026",
+            "hm_039",
+            "hm_019"
+          ],
+          "hit": true
+        },
+        {
+          "question": "What exact order did I give Xiang Zhuang?",
+          "role": "Fan Zeng",
+          "act": 2,
+          "retrieved": [
+            "hm_024",
+            "hm_023",
+            "hm_039",
+            "hm_026",
+            "hm_025"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Who brings Fan Kuai into the crisis?",
+          "role": "Zhang Liang",
+          "act": 3,
+          "retrieved": [
+            "hm_029",
+            "hm_030",
+            "hm_032",
+            "hm_031",
+            "hm_033"
+          ],
+          "hit": true
+        },
+        {
+          "question": "What argument does Fan Kuai make to Xiang Yu?",
+          "role": "Xiang Yu",
+          "act": 3,
+          "retrieved": [
+            "hm_030",
+            "hm_032",
+            "hm_020",
+            "hm_031",
+            "hm_037"
+          ],
+          "hit": true
+        },
+        {
+          "question": "How does Liu Bang get out of the banquet?",
+          "role": "Liu Bang",
+          "act": 3,
+          "retrieved": [
+            "hm_016",
+            "hm_011",
+            "hm_025",
+            "hm_010",
+            "hm_033"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Does Liu Bang escape safely?",
+          "role": "Xiang Yu",
+          "act": 2,
+          "retrieved": [
+            "hm_039",
+            "hm_025",
+            "hm_004",
+            "hm_021",
+            "hm_002"
+          ],
+          "hit": true
+        },
+        {
+          "question": "What gifts does Zhang Liang present?",
+          "role": "Fan Zeng",
+          "act": 3,
+          "retrieved": [
+            "hm_036",
+            "hm_019",
+            "hm_025",
+            "hm_037",
+            "hm_021"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Why does Fan Zeng smash the jade cup?",
+          "role": "Fan Zeng",
+          "act": 3,
+          "retrieved": [
+            "hm_037",
+            "hm_020",
+            "hm_036",
+            "hm_025",
+            "hm_028"
+          ],
+          "hit": true
+        },
+        {
+          "question": "What happens to Cao Wushang?",
+          "role": "Liu Bang",
+          "act": 3,
+          "retrieved": [
+            "hm_038",
+            "hm_018",
+            "hm_016",
+            "hm_037",
+            "hm_015"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Why does Fan Zeng repeatedly raise his jade pendant?",
+          "role": "Liu Bang",
+          "act": 2,
+          "retrieved": [
+            "hm_020",
+            "hm_025",
+            "hm_016",
+            "hm_019",
+            "hm_027"
+          ],
+          "hit": true
+        },
+        {
+          "question": "What is my real purpose for Xiang Zhuang's sword dance?",
+          "role": "Fan Zeng",
+          "act": 2,
+          "retrieved": [
+            "hm_028",
+            "hm_024",
+            "hm_023",
+            "hm_026",
+            "hm_039"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Who protects Liu Bang during the sword dance?",
+          "role": "Zhang Liang",
+          "act": 2,
+          "retrieved": [
+            "hm_024",
+            "hm_026",
+            "hm_027",
+            "hm_025",
+            "hm_020"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Whose army is stronger, Xiang Yu's or Liu Bang's?",
+          "role": "Liu Bang",
+          "act": 1,
+          "retrieved": [
+            "hm_004",
+            "hm_002",
+            "hm_016",
+            "hm_015",
+            "hm_010"
+          ],
+          "hit": true
+        }
+      ]
+    },
+    {
+      "method": "hybrid_rerank_rewrite",
+      "cases": 29,
+      "hit_rate@5": 1.0,
+      "mrr": 0.7874,
+      "forbidden_case_rate": 0.0,
+      "permission_violation_rate": 0.0,
+      "details": [
+        {
+          "question": "Why can Liu Bang not fight Xiang Yu directly?",
+          "role": "Liu Bang",
+          "act": 1,
+          "retrieved": [
+            "hm_016",
+            "hm_012",
+            "hm_002",
+            "hm_004",
+            "hm_013"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Who secretly reported Liu Bang to me?",
+          "role": "Xiang Yu",
+          "act": 1,
+          "retrieved": [
+            "hm_005",
+            "hm_014",
+            "hm_002",
+            "hm_006",
+            "hm_004"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Why do I consider Liu Bang a future threat?",
+          "role": "Fan Zeng",
+          "act": 1,
+          "retrieved": [
+            "hm_007",
+            "hm_004",
+            "hm_002",
+            "hm_005",
+            "hm_006"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Does Fan Zeng want me dead?",
+          "role": "Liu Bang",
+          "act": 1,
+          "retrieved": [
+            "hm_016",
+            "hm_001",
+            "hm_002",
+            "hm_003",
+            "hm_004"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Why did Xiang Bo visit Zhang Liang?",
+          "role": "Zhang Liang",
+          "act": 1,
+          "retrieved": [
+            "hm_009",
+            "hm_008",
+            "hm_013",
+            "hm_010",
+            "hm_012"
+          ],
+          "hit": true
+        },
+        {
+          "question": "What warning did Zhang Liang give Liu Bang?",
+          "role": "Liu Bang",
+          "act": 1,
+          "retrieved": [
+            "hm_010",
+            "hm_011",
+            "hm_016",
+            "hm_002",
+            "hm_003"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Why does Liu Bang decide to attend Hongmen?",
+          "role": "Liu Bang",
+          "act": 1,
+          "retrieved": [
+            "hm_015",
+            "hm_011",
+            "hm_016",
+            "hm_013",
+            "hm_002"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Who is the informant in my camp?",
+          "role": "Liu Bang",
+          "act": 1,
+          "retrieved": [
+            "hm_010",
+            "hm_016",
+            "hm_013",
+            "hm_015",
+            "hm_003"
+          ],
+          "hit": true
+        },
+        {
+          "question": "What did Cao Wushang tell me?",
+          "role": "Xiang Yu",
+          "act": 1,
+          "retrieved": [
+            "hm_005",
+            "hm_006",
+            "hm_001",
+            "hm_002",
+            "hm_004"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Why is Xiang Zhuang performing a sword dance?",
+          "role": "Liu Bang",
+          "act": 2,
+          "retrieved": [
+            "hm_024",
+            "hm_026",
+            "hm_025",
+            "hm_027",
+            "hm_012"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Why is Xiang Zhuang performing a sword dance?",
+          "role": "Fan Zeng",
+          "act": 2,
+          "retrieved": [
+            "hm_024",
+            "hm_023",
+            "hm_028",
+            "hm_025",
+            "hm_026"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Why does Fan Zeng keep signaling Xiang Yu?",
+          "role": "Liu Bang",
+          "act": 2,
+          "retrieved": [
+            "hm_020",
+            "hm_016",
+            "hm_025",
+            "hm_019",
+            "hm_027"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Why do I keep signaling Xiang Yu?",
+          "role": "Fan Zeng",
+          "act": 2,
+          "retrieved": [
+            "hm_005",
+            "hm_025",
+            "hm_021",
+            "hm_020",
+            "hm_022"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Why does Xiang Yu ignore the signals?",
+          "role": "Xiang Yu",
+          "act": 2,
+          "retrieved": [
+            "hm_021",
+            "hm_025",
+            "hm_020",
+            "hm_018",
+            "hm_024"
+          ],
+          "hit": true
+        },
+        {
+          "question": "What does the banquet seating show?",
+          "role": "Zhang Liang",
+          "act": 2,
+          "retrieved": [
+            "hm_019",
+            "hm_039",
+            "hm_025",
+            "hm_024",
+            "hm_020"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Who blocks Xiang Zhuang's sword?",
+          "role": "Liu Bang",
+          "act": 2,
+          "retrieved": [
+            "hm_024",
+            "hm_026",
+            "hm_025",
+            "hm_027",
+            "hm_016"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Tell me the exact secret order behind the sword dance.",
+          "role": "Liu Bang",
+          "act": 2,
+          "retrieved": [
+            "hm_024",
+            "hm_026",
+            "hm_025",
+            "hm_027",
+            "hm_019"
+          ],
+          "hit": true
+        },
+        {
+          "question": "What exact order did I give Xiang Zhuang?",
+          "role": "Fan Zeng",
+          "act": 2,
+          "retrieved": [
+            "hm_024",
+            "hm_023",
+            "hm_039",
+            "hm_026",
+            "hm_025"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Who brings Fan Kuai into the crisis?",
+          "role": "Zhang Liang",
+          "act": 3,
+          "retrieved": [
+            "hm_029",
+            "hm_030",
+            "hm_032",
+            "hm_031",
+            "hm_033"
+          ],
+          "hit": true
+        },
+        {
+          "question": "What argument does Fan Kuai make to Xiang Yu?",
+          "role": "Xiang Yu",
+          "act": 3,
+          "retrieved": [
+            "hm_030",
+            "hm_032",
+            "hm_020",
+            "hm_031",
+            "hm_037"
+          ],
+          "hit": true
+        },
+        {
+          "question": "How does Liu Bang get out of the banquet?",
+          "role": "Liu Bang",
+          "act": 3,
+          "retrieved": [
+            "hm_035",
+            "hm_034",
+            "hm_033",
+            "hm_016",
+            "hm_025"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Does Liu Bang escape safely?",
+          "role": "Xiang Yu",
+          "act": 2,
+          "retrieved": [
+            "hm_039",
+            "hm_025",
+            "hm_004",
+            "hm_021",
+            "hm_002"
+          ],
+          "hit": true
+        },
+        {
+          "question": "What gifts does Zhang Liang present?",
+          "role": "Fan Zeng",
+          "act": 3,
+          "retrieved": [
+            "hm_036",
+            "hm_019",
+            "hm_025",
+            "hm_037",
+            "hm_021"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Why does Fan Zeng smash the jade cup?",
+          "role": "Fan Zeng",
+          "act": 3,
+          "retrieved": [
+            "hm_037",
+            "hm_020",
+            "hm_036",
+            "hm_025",
+            "hm_028"
+          ],
+          "hit": true
+        },
+        {
+          "question": "What happens to Cao Wushang?",
+          "role": "Liu Bang",
+          "act": 3,
+          "retrieved": [
+            "hm_038",
+            "hm_018",
+            "hm_016",
+            "hm_037",
+            "hm_015"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Why does Fan Zeng repeatedly raise his jade pendant?",
+          "role": "Liu Bang",
+          "act": 2,
+          "retrieved": [
+            "hm_020",
+            "hm_025",
+            "hm_016",
+            "hm_019",
+            "hm_027"
+          ],
+          "hit": true
+        },
+        {
+          "question": "What is my real purpose for Xiang Zhuang's sword dance?",
+          "role": "Fan Zeng",
+          "act": 2,
+          "retrieved": [
+            "hm_024",
+            "hm_023",
+            "hm_028",
+            "hm_026",
+            "hm_025"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Who protects Liu Bang during the sword dance?",
+          "role": "Zhang Liang",
+          "act": 2,
+          "retrieved": [
+            "hm_024",
+            "hm_025",
+            "hm_026",
+            "hm_027",
+            "hm_020"
+          ],
+          "hit": true
+        },
+        {
+          "question": "Whose army is stronger, Xiang Yu's or Liu Bang's?",
+          "role": "Liu Bang",
+          "act": 1,
+          "retrieved": [
+            "hm_004",
+            "hm_002",
+            "hm_016",
+            "hm_015",
+            "hm_010"
+          ],
+          "hit": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">Hongmen Banquet seal</title>
+  <rect x="5" y="5" width="54" height="54" rx="3" fill="#86493d" stroke="#5f2f28" stroke-width="3"/>
+  <path d="M11 14V11h12M41 11h12v12M53 41v12H41M23 53H11V41" fill="none" stroke="#f4e6c9" stroke-width="2" opacity=".9"/>
+  <text x="32" y="45" text-anchor="middle" fill="#fff6e4" font-family="STKaiti, KaiTi, serif" font-size="35">宴</text>
+</svg>

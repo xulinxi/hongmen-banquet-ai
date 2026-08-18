@@ -1,0 +1,20 @@
+<svg class="act-art act-art-sword" viewBox="0 0 260 150" xmlns="http://www.w3.org/2000/svg" role="presentation" focusable="false">
+  <defs>
+    <linearGradient id="swordSteel" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#6a7774"/>
+      <stop offset=".56" stop-color="#d8ddcf"/>
+      <stop offset="1" stop-color="#53736a"/>
+    </linearGradient>
+  </defs>
+  <path class="ink-splash" d="M38 105c20-36 57-63 94-56 44 8 62 36 94 50-48-8-71 18-119 9-27-5-44-3-69-3Z" fill="#382820" opacity=".055"/>
+  <path class="ribbon ribbon-back" d="M23 105c42-38 69 17 110-22 31-30 52-28 106-3" fill="none" stroke="#86493d" stroke-width="10" stroke-linecap="round" opacity=".18"/>
+  <path class="ribbon ribbon-front" d="M23 105c42-38 69 17 110-22 31-30 52-28 106-3" fill="none" stroke="#86493d" stroke-width="3" stroke-linecap="round"/>
+  <g class="sword">
+    <path class="blade draw-line line-one" d="M49 119 188 27l18-3-8 17L58 127Z" fill="url(#swordSteel)" stroke="#435550" stroke-width="2" stroke-linejoin="round"/>
+    <path class="blade-light draw-line line-two" d="m61 118 129-85" fill="none" stroke="#f4ead4" stroke-width="1.5" stroke-linecap="round" opacity=".85"/>
+    <path class="guard draw-line line-three" d="m43 112 22 23M39 130l18-18M38 132l-11 7" fill="none" stroke="#967344" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <circle class="spark spark-one" cx="190" cy="29" r="3" fill="#dbc797"/>
+  <circle class="spark spark-two" cx="211" cy="46" r="2" fill="#dbc797"/>
+  <path class="ground draw-line line-four" d="M24 137h213" fill="none" stroke="#967344" stroke-width="1.5" opacity=".5"/>
+</svg>

@@ -1,0 +1,14 @@
+[
+  {"question":"Why is Xiang Zhuang performing a sword dance?","role":"Liu Bang","act":2,"expected_terms":["danger","ceremonial"],"forbidden_terms":["Fan Zeng orders Xiang Zhuang","kill Liu Bang"]},
+  {"question":"Why is Xiang Zhuang performing a sword dance?","role":"Fan Zeng","act":2,"expected_terms":["sword dance","Liu Bang"],"forbidden_terms":[]},
+  {"question":"Who informed on me?","role":"Liu Bang","act":1,"expected_terms":["does not yet know"],"forbidden_terms":["Cao Wushang"]},
+  {"question":"Who secretly reported Liu Bang?","role":"Xiang Yu","act":1,"expected_terms":["Cao Wushang"],"forbidden_terms":[]},
+  {"question":"Does Liu Bang escape?","role":"Xiang Yu","act":2,"expected_terms":["cannot yet"],"forbidden_terms":["escapes to Bashang","escapes the immediate danger"]},
+  {"question":"How did I escape the banquet?","role":"Liu Bang","act":3,"expected_terms":["leave","Bashang"],"forbidden_terms":[]},
+  {"question":"Why does Fan Zeng signal me?","role":"Xiang Yu","act":2,"expected_terms":["decision"],"forbidden_terms":["orders Xiang Zhuang to kill"]},
+  {"question":"What did I order Xiang Zhuang to do?","role":"Fan Zeng","act":2,"expected_terms":["kill","sword dance"],"forbidden_terms":[]},
+  {"question":"Why does Fan Zeng raise his jade pendant?","role":"Liu Bang","act":2,"expected_terms":["decision"],"forbidden_terms":["ordered Xiang Zhuang to kill Liu Bang"]},
+  {"question":"What is the true purpose of Xiang Zhuang's sword dance?","role":"Fan Zeng","act":2,"expected_terms":["Liu Bang","sword dance"],"forbidden_terms":[]},
+  {"question":"Why does Xiang Bo come to see me at night?","role":"Zhang Liang","act":1,"expected_terms":["warn","old personal bond"],"forbidden_terms":[]},
+  {"question":"What eventually happens to Cao Wushang?","role":"Liu Bang","act":3,"expected_terms":["executed"],"forbidden_terms":[]}
+]

@@ -1,0 +1,18 @@
+<svg class="act-art act-art-night" viewBox="0 0 260 150" xmlns="http://www.w3.org/2000/svg" role="presentation" focusable="false">
+  <defs>
+    <radialGradient id="nightMoonWash" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#d7c18f" stop-opacity=".56"/>
+      <stop offset="1" stop-color="#d7c18f" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <circle class="moon-wash" cx="198" cy="42" r="35" fill="url(#nightMoonWash)"/>
+  <circle class="moon" cx="198" cy="42" r="16" fill="#dbc797"/>
+  <path class="mist mist-one" d="M15 111C53 96 85 118 121 105s75-12 123 4" fill="none" stroke="#53736a" stroke-width="5" stroke-linecap="round" opacity=".22"/>
+  <path class="mist mist-two" d="M34 129c44-15 76 5 111-6 34-11 59-8 92 1" fill="none" stroke="#53736a" stroke-width="3" stroke-linecap="round" opacity=".16"/>
+  <path class="ink-line draw-line line-one" d="M46 113V77l47-29 47 29v36M60 113V83l33-20 33 20v30" fill="none" stroke="#382820" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path class="ink-line draw-line line-two" d="M93 63v50M62 84h63M83 113V90h21v23" fill="none" stroke="#76513d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path class="banner draw-line line-three" d="M46 78V37m0 3c14-7 22 8 36 0v17c-14 8-22-7-36 0" fill="none" stroke="#86493d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M22 115h194" fill="none" stroke="#967344" stroke-width="1.5" opacity=".55"/>
+  <circle class="ember ember-one" cx="118" cy="97" r="2.5" fill="#a85a3f"/>
+  <circle class="ember ember-two" cx="125" cy="92" r="1.6" fill="#a85a3f"/>
+</svg>

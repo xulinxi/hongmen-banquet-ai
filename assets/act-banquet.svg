@@ -1,0 +1,17 @@
+<svg class="act-art act-art-banquet" viewBox="0 0 260 150" xmlns="http://www.w3.org/2000/svg" role="presentation" focusable="false">
+  <defs>
+    <radialGradient id="banquetGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#c38b4b" stop-opacity=".48"/>
+      <stop offset="1" stop-color="#c38b4b" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse class="lamp-glow" cx="132" cy="61" rx="44" ry="40" fill="url(#banquetGlow)"/>
+  <path class="drape draw-line line-one" d="M18 27c42 21 78 2 112 17 35 15 70-5 112-18" fill="none" stroke="#86493d" stroke-width="2.5" stroke-linecap="round" opacity=".75"/>
+  <path class="ink-line draw-line line-two" d="M35 115h190M52 115l-8 17m164-17 8 17M67 100h126l17 15H50l17-15Z" fill="none" stroke="#382820" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path class="bronze-vessel draw-line line-three" d="M113 91h38m-35-23h32l-5 23h-22l-5-23Zm7-7h18m-12 30v9m-9 0h18" fill="none" stroke="#967344" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path class="flame flame-outer" d="M131 58c-9-9 5-16 0-27 14 11 16 21 6 31Z" fill="#a85a3f" opacity=".84"/>
+  <path class="flame flame-inner" d="M133 57c-3-6 5-9 3-16 7 8 5 13 1 18Z" fill="#dbc797"/>
+  <path class="guest draw-line line-four" d="M28 95c7-17 22-23 35-10l5 15M232 95c-7-17-22-23-35-10l-5 15M43 70a8 8 0 1 0 0 .1M217 70a8 8 0 1 1 0 .1" fill="none" stroke="#53736a" stroke-width="3" stroke-linecap="round"/>
+  <circle class="signal signal-one" cx="91" cy="67" r="3" fill="#86493d"/>
+  <circle class="signal signal-two" cx="171" cy="67" r="3" fill="#86493d"/>
+</svg>

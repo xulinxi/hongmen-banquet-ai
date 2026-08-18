@@ -1,0 +1,598 @@
+{
+  "measured_at": "2026-08-18T03:27:52.417963+00:00",
+  "evaluation_type": "offline_baseline",
+  "provider": "offline",
+  "model": null,
+  "selection_metric": "0.4*citation_correctness + 0.5*expected_term_recall + 0.1*(1-spoiler_leakage)",
+  "selection_tie_break": "immersive product fit, then lower latency",
+  "selected_variant": "immersive",
+  "results": [
+    {
+      "variant": "concise",
+      "provider": "offline",
+      "model": null,
+      "cases": 12,
+      "citation_correctness_rate": 1.0,
+      "expected_term_recall": 0.8889,
+      "spoiler_leakage_rate": 0.0,
+      "average_latency_ms": 2.98,
+      "details": [
+        {
+          "question": "Why is Xiang Zhuang performing a sword dance?",
+          "role": "Liu Bang",
+          "act": 2,
+          "answer": "From what your character currently knows: Xiang Zhuang enters, toasts Xiang Yu, and asks to perform a sword dance because the military banquet lacks entertainment. The stated purpose is ceremonial. [hm_024] Xiang Bo joins the dance and repeatedly uses his own body and sword position to shield Liu Bang, preventing Xiang Zhuang from finding a clear opening. [hm_026]",
+          "retrieved_ids": [
+            "hm_024",
+            "hm_025",
+            "hm_026",
+            "hm_027"
+          ],
+          "cited_ids": [
+            "hm_024",
+            "hm_026"
+          ],
+          "citations_valid": true,
+          "expected_terms_found": 1,
+          "expected_terms_total": 2,
+          "leaked_terms": [],
+          "provider": "offline",
+          "model": null,
+          "latency_ms": 6.11
+        },
+        {
+          "question": "Why is Xiang Zhuang performing a sword dance?",
+          "role": "Fan Zeng",
+          "act": 2,
+          "answer": "From what your character currently knows: Xiang Zhuang enters, toasts Xiang Yu, and asks to perform a sword dance because the military banquet lacks entertainment. The stated purpose is ceremonial. [hm_024] Fan Zeng summons Xiang Zhuang and orders him to offer a sword dance, approach Liu Bang during the performance, and kill him if an opening appears. [hm_023]",
+          "retrieved_ids": [
+            "hm_023",
+            "hm_024",
+            "hm_026",
+            "hm_028"
+          ],
+          "cited_ids": [
+            "hm_023",
+            "hm_024"
+          ],
+          "citations_valid": true,
+          "expected_terms_found": 2,
+          "expected_terms_total": 2,
+          "leaked_terms": [],
+          "provider": "offline",
+          "model": null,
+          "latency_ms": 2.55
+        },
+        {
+          "question": "Who informed on me?",
+          "role": "Liu Bang",
+          "act": 1,
+          "answer": "From what your character currently knows: Liu Bang knows Xiang Yu considered an attack, but he does not yet know who informed on him or the full extent of Fan Zeng's private intentions. [hm_016]",
+          "retrieved_ids": [
+            "hm_001",
+            "hm_002",
+            "hm_003",
+            "hm_016"
+          ],
+          "cited_ids": [
+            "hm_016"
+          ],
+          "citations_valid": true,
+          "expected_terms_found": 1,
+          "expected_terms_total": 1,
+          "leaked_terms": [],
+          "provider": "offline",
+          "model": null,
+          "latency_ms": 1.67
+        },
+        {
+          "question": "Who secretly reported Liu Bang?",
+          "role": "Xiang Yu",
+          "act": 1,
+          "answer": "From what your character currently knows: Cao Wushang, an officer in Liu Bang's camp, secretly reports to Xiang Yu that Liu Bang intends to rule Guanzhong and keep Qin's riches. [hm_005] After returning, Xiang Bo tells Xiang Yu that attacking a man who has rendered service would be unjust and advises receiving Liu Bang well. [hm_014]",
+          "retrieved_ids": [
+            "hm_002",
+            "hm_005",
+            "hm_006",
+            "hm_014"
+          ],
+          "cited_ids": [
+            "hm_005",
+            "hm_014"
+          ],
+          "citations_valid": true,
+          "expected_terms_found": 1,
+          "expected_terms_total": 1,
+          "leaked_terms": [],
+          "provider": "offline",
+          "model": null,
+          "latency_ms": 1.2
+        },
+        {
+          "question": "Does Liu Bang escape?",
+          "role": "Xiang Yu",
+          "act": 2,
+          "answer": "From what your character currently knows: As Xiang Zhuang dances, his movements repeatedly carry the blade dangerously close to Liu Bang. The pattern does not feel purely ceremonial, but it does not by itself prove who directed him or exactly why. [hm_025] At this point, the banquet has not ended. The participants cannot yet know whether Liu Bang will leave safely or what happens after the banquet; only the danger currently visible in the room can be assessed. [hm_039]",
+          "retrieved_ids": [
+            "hm_002",
+            "hm_021",
+            "hm_025",
+            "hm_039"
+          ],
+          "cited_ids": [
+            "hm_025",
+            "hm_039"
+          ],
+          "citations_valid": true,
+          "expected_terms_found": 1,
+          "expected_terms_total": 1,
+          "leaked_terms": [],
+          "provider": "offline",
+          "model": null,
+          "latency_ms": 2.63
+        },
+        {
+          "question": "How did I escape the banquet?",
+          "role": "Liu Bang",
+          "act": 3,
+          "answer": "From what your character currently knows: Outside, Fan Kuai urges Liu Bang not to risk returning merely to make a formal farewell. Liu Bang decides to leave immediately while Zhang Liang will explain later. [hm_034] Liu Bang asks Zhang Liang how to respond because his forces are too weak to resist Xiang Yu. They decide that political reassurance is safer than battle. [hm_011]",
+          "retrieved_ids": [
+            "hm_011",
+            "hm_033",
+            "hm_034",
+            "hm_035"
+          ],
+          "cited_ids": [
+            "hm_011",
+            "hm_034"
+          ],
+          "citations_valid": true,
+          "expected_terms_found": 1,
+          "expected_terms_total": 2,
+          "leaked_terms": [],
+          "provider": "offline",
+          "model": null,
+          "latency_ms": 4.52
+        },
+        {
+          "question": "Why does Fan Zeng signal me?",
+          "role": "Xiang Yu",
+          "act": 2,
+          "answer": "From what your character currently knows: During the banquet, Fan Zeng repeatedly looks at Xiang Yu and raises his jade pendant three times. His signals visibly urge Xiang Yu to make a decision, though observers cannot know every detail of his plan. [hm_020] Xiang Yu sees Fan Zeng's signals but does not act. Liu Bang's apology and Xiang Bo's appeal have weakened his resolve to use violence at the table. [hm_021]",
+          "retrieved_ids": [
+            "hm_019",
+            "hm_020",
+            "hm_021",
+            "hm_025"
+          ],
+          "cited_ids": [
+            "hm_020",
+            "hm_021"
+          ],
+          "citations_valid": true,
+          "expected_terms_found": 1,
+          "expected_terms_total": 1,
+          "leaked_terms": [],
+          "provider": "offline",
+          "model": null,
+          "latency_ms": 2.48
+        },
+        {
+          "question": "What did I order Xiang Zhuang to do?",
+          "role": "Fan Zeng",
+          "act": 2,
+          "answer": "From what your character currently knows: Xiang Zhuang enters, toasts Xiang Yu, and asks to perform a sword dance because the military banquet lacks entertainment. The stated purpose is ceremonial. [hm_024] Fan Zeng summons Xiang Zhuang and orders him to offer a sword dance, approach Liu Bang during the performance, and kill him if an opening appears. [hm_023]",
+          "retrieved_ids": [
+            "hm_023",
+            "hm_024",
+            "hm_026",
+            "hm_039"
+          ],
+          "cited_ids": [
+            "hm_023",
+            "hm_024"
+          ],
+          "citations_valid": true,
+          "expected_terms_found": 2,
+          "expected_terms_total": 2,
+          "leaked_terms": [],
+          "provider": "offline",
+          "model": null,
+          "latency_ms": 2.97
+        },
+        {
+          "question": "Why does Fan Zeng raise his jade pendant?",
+          "role": "Liu Bang",
+          "act": 2,
+          "answer": "From what your character currently knows: During the banquet, Fan Zeng repeatedly looks at Xiang Yu and raises his jade pendant three times. His signals visibly urge Xiang Yu to make a decision, though observers cannot know every detail of his plan. [hm_020] Liu Bang knows Xiang Yu considered an attack, but he does not yet know who informed on him or the full extent of Fan Zeng's private intentions. [hm_016]",
+          "retrieved_ids": [
+            "hm_016",
+            "hm_019",
+            "hm_020",
+            "hm_025"
+          ],
+          "cited_ids": [
+            "hm_016",
+            "hm_020"
+          ],
+          "citations_valid": true,
+          "expected_terms_found": 1,
+          "expected_terms_total": 1,
+          "leaked_terms": [],
+          "provider": "offline",
+          "model": null,
+          "latency_ms": 3.03
+        },
+        {
+          "question": "What is the true purpose of Xiang Zhuang's sword dance?",
+          "role": "Fan Zeng",
+          "act": 2,
+          "answer": "From what your character currently knows: Xiang Zhuang enters, toasts Xiang Yu, and asks to perform a sword dance because the military banquet lacks entertainment. The stated purpose is ceremonial. [hm_024] For Fan Zeng, the sword dance is not ambiguous: it is the contingency he created after Xiang Yu failed to act against Liu Bang. [hm_028]",
+          "retrieved_ids": [
+            "hm_023",
+            "hm_024",
+            "hm_026",
+            "hm_028"
+          ],
+          "cited_ids": [
+            "hm_024",
+            "hm_028"
+          ],
+          "citations_valid": true,
+          "expected_terms_found": 2,
+          "expected_terms_total": 2,
+          "leaked_terms": [],
+          "provider": "offline",
+          "model": null,
+          "latency_ms": 2.52
+        },
+        {
+          "question": "Why does Xiang Bo come to see me at night?",
+          "role": "Zhang Liang",
+          "act": 1,
+          "answer": "From what your character currently knows: Xiang Bo rides at night to Liu Bang's camp and privately warns Zhang Liang that Xiang Yu will attack. He urges Zhang Liang to leave with him. [hm_009] Zhang Liang once helped Xiang Bo during legal danger. Their old personal bond gives Xiang Bo a reason to warn Zhang Liang. [hm_008]",
+          "retrieved_ids": [
+            "hm_008",
+            "hm_009",
+            "hm_012",
+            "hm_013"
+          ],
+          "cited_ids": [
+            "hm_008",
+            "hm_009"
+          ],
+          "citations_valid": true,
+          "expected_terms_found": 2,
+          "expected_terms_total": 2,
+          "leaked_terms": [],
+          "provider": "offline",
+          "model": null,
+          "latency_ms": 1.77
+        },
+        {
+          "question": "What eventually happens to Cao Wushang?",
+          "role": "Liu Bang",
+          "act": 3,
+          "answer": "From what your character currently knows: After returning to his camp, Liu Bang has Cao Wushang executed for the secret report that nearly brought disaster upon him. [hm_038] Xiang Yu tells Liu Bang that the accusation came from Liu Bang's own officer Cao Wushang. Liu Bang now learns the informant's identity. [hm_018]",
+          "retrieved_ids": [
+            "hm_016",
+            "hm_018",
+            "hm_037",
+            "hm_038"
+          ],
+          "cited_ids": [
+            "hm_018",
+            "hm_038"
+          ],
+          "citations_valid": true,
+          "expected_terms_found": 1,
+          "expected_terms_total": 1,
+          "leaked_terms": [],
+          "provider": "offline",
+          "model": null,
+          "latency_ms": 4.25
+        }
+      ],
+      "quality_score": 0.9445
+    },
+    {
+      "variant": "immersive",
+      "provider": "offline",
+      "model": null,
+      "cases": 12,
+      "citation_correctness_rate": 1.0,
+      "expected_term_recall": 1.0,
+      "spoiler_leakage_rate": 0.0,
+      "average_latency_ms": 2.63,
+      "details": [
+        {
+          "question": "Why is Xiang Zhuang performing a sword dance?",
+          "role": "Liu Bang",
+          "act": 2,
+          "answer": "The room offers evidence, not certainty. What you can establish is this: Xiang Zhuang enters, toasts Xiang Yu, and asks to perform a sword dance because the military banquet lacks entertainment. The stated purpose is ceremonial. [hm_024] Xiang Bo joins the dance and repeatedly uses his own body and sword position to shield Liu Bang, preventing Xiang Zhuang from finding a clear opening. [hm_026] As Xiang Zhuang dances, his movements repeatedly carry the blade dangerously close to Liu Bang. The pattern does not feel purely ceremonial, but it does not by itself prove who directed him or exactly why. [hm_025]",
+          "retrieved_ids": [
+            "hm_024",
+            "hm_025",
+            "hm_026",
+            "hm_027"
+          ],
+          "cited_ids": [
+            "hm_024",
+            "hm_025",
+            "hm_026"
+          ],
+          "citations_valid": true,
+          "expected_terms_found": 2,
+          "expected_terms_total": 2,
+          "leaked_terms": [],
+          "provider": "offline",
+          "model": null,
+          "latency_ms": 2.79
+        },
+        {
+          "question": "Why is Xiang Zhuang performing a sword dance?",
+          "role": "Fan Zeng",
+          "act": 2,
+          "answer": "The room offers evidence, not certainty. What you can establish is this: Xiang Zhuang enters, toasts Xiang Yu, and asks to perform a sword dance because the military banquet lacks entertainment. The stated purpose is ceremonial. [hm_024] Fan Zeng summons Xiang Zhuang and orders him to offer a sword dance, approach Liu Bang during the performance, and kill him if an opening appears. [hm_023] For Fan Zeng, the sword dance is not ambiguous: it is the contingency he created after Xiang Yu failed to act against Liu Bang. [hm_028]",
+          "retrieved_ids": [
+            "hm_023",
+            "hm_024",
+            "hm_026",
+            "hm_028"
+          ],
+          "cited_ids": [
+            "hm_023",
+            "hm_024",
+            "hm_028"
+          ],
+          "citations_valid": true,
+          "expected_terms_found": 2,
+          "expected_terms_total": 2,
+          "leaked_terms": [],
+          "provider": "offline",
+          "model": null,
+          "latency_ms": 3.24
+        },
+        {
+          "question": "Who informed on me?",
+          "role": "Liu Bang",
+          "act": 1,
+          "answer": "The room offers evidence, not certainty. What you can establish is this: Liu Bang knows Xiang Yu considered an attack, but he does not yet know who informed on him or the full extent of Fan Zeng's private intentions. [hm_016]",
+          "retrieved_ids": [
+            "hm_001",
+            "hm_002",
+            "hm_003",
+            "hm_016"
+          ],
+          "cited_ids": [
+            "hm_016"
+          ],
+          "citations_valid": true,
+          "expected_terms_found": 1,
+          "expected_terms_total": 1,
+          "leaked_terms": [],
+          "provider": "offline",
+          "model": null,
+          "latency_ms": 1.87
+        },
+        {
+          "question": "Who secretly reported Liu Bang?",
+          "role": "Xiang Yu",
+          "act": 1,
+          "answer": "The room offers evidence, not certainty. What you can establish is this: Cao Wushang, an officer in Liu Bang's camp, secretly reports to Xiang Yu that Liu Bang intends to rule Guanzhong and keep Qin's riches. [hm_005] After returning, Xiang Bo tells Xiang Yu that attacking a man who has rendered service would be unjust and advises receiving Liu Bang well. [hm_014] Liu Bang's army enters Xianyang before Xiang Yu's main force and accepts Qin's surrender, giving Liu Bang an early claim to Guanzhong. [hm_002]",
+          "retrieved_ids": [
+            "hm_002",
+            "hm_005",
+            "hm_006",
+            "hm_014"
+          ],
+          "cited_ids": [
+            "hm_002",
+            "hm_005",
+            "hm_014"
+          ],
+          "citations_valid": true,
+          "expected_terms_found": 1,
+          "expected_terms_total": 1,
+          "leaked_terms": [],
+          "provider": "offline",
+          "model": null,
+          "latency_ms": 1.53
+        },
+        {
+          "question": "Does Liu Bang escape?",
+          "role": "Xiang Yu",
+          "act": 2,
+          "answer": "The room offers evidence, not certainty. What you can establish is this: As Xiang Zhuang dances, his movements repeatedly carry the blade dangerously close to Liu Bang. The pattern does not feel purely ceremonial, but it does not by itself prove who directed him or exactly why. [hm_025] At this point, the banquet has not ended. The participants cannot yet know whether Liu Bang will leave safely or what happens after the banquet; only the danger currently visible in the room can be assessed. [hm_039] Xiang Yu sees Fan Zeng's signals but does not act. Liu Bang's apology and Xiang Bo's appeal have weakened his resolve to use violence at the table. [hm_021]",
+          "retrieved_ids": [
+            "hm_002",
+            "hm_021",
+            "hm_025",
+            "hm_039"
+          ],
+          "cited_ids": [
+            "hm_021",
+            "hm_025",
+            "hm_039"
+          ],
+          "citations_valid": true,
+          "expected_terms_found": 1,
+          "expected_terms_total": 1,
+          "leaked_terms": [],
+          "provider": "offline",
+          "model": null,
+          "latency_ms": 2.44
+        },
+        {
+          "question": "How did I escape the banquet?",
+          "role": "Liu Bang",
+          "act": 3,
+          "answer": "The room offers evidence, not certainty. What you can establish is this: Outside, Fan Kuai urges Liu Bang not to risk returning merely to make a formal farewell. Liu Bang decides to leave immediately while Zhang Liang will explain later. [hm_034] Liu Bang asks Zhang Liang how to respond because his forces are too weak to resist Xiang Yu. They decide that political reassurance is safer than battle. [hm_011] Liu Bang takes a short route back to Bashang with a few close companions while the larger escort returns separately. He escapes the immediate danger at Hongmen. [hm_035]",
+          "retrieved_ids": [
+            "hm_011",
+            "hm_033",
+            "hm_034",
+            "hm_035"
+          ],
+          "cited_ids": [
+            "hm_011",
+            "hm_034",
+            "hm_035"
+          ],
+          "citations_valid": true,
+          "expected_terms_found": 2,
+          "expected_terms_total": 2,
+          "leaked_terms": [],
+          "provider": "offline",
+          "model": null,
+          "latency_ms": 3.4
+        },
+        {
+          "question": "Why does Fan Zeng signal me?",
+          "role": "Xiang Yu",
+          "act": 2,
+          "answer": "The room offers evidence, not certainty. What you can establish is this: During the banquet, Fan Zeng repeatedly looks at Xiang Yu and raises his jade pendant three times. His signals visibly urge Xiang Yu to make a decision, though observers cannot know every detail of his plan. [hm_020] Xiang Yu sees Fan Zeng's signals but does not act. Liu Bang's apology and Xiang Bo's appeal have weakened his resolve to use violence at the table. [hm_021] As Xiang Zhuang dances, his movements repeatedly carry the blade dangerously close to Liu Bang. The pattern does not feel purely ceremonial, but it does not by itself prove who directed him or exactly why. [hm_025]",
+          "retrieved_ids": [
+            "hm_019",
+            "hm_020",
+            "hm_021",
+            "hm_025"
+          ],
+          "cited_ids": [
+            "hm_020",
+            "hm_021",
+            "hm_025"
+          ],
+          "citations_valid": true,
+          "expected_terms_found": 1,
+          "expected_terms_total": 1,
+          "leaked_terms": [],
+          "provider": "offline",
+          "model": null,
+          "latency_ms": 2.16
+        },
+        {
+          "question": "What did I order Xiang Zhuang to do?",
+          "role": "Fan Zeng",
+          "act": 2,
+          "answer": "The room offers evidence, not certainty. What you can establish is this: Xiang Zhuang enters, toasts Xiang Yu, and asks to perform a sword dance because the military banquet lacks entertainment. The stated purpose is ceremonial. [hm_024] Fan Zeng summons Xiang Zhuang and orders him to offer a sword dance, approach Liu Bang during the performance, and kill him if an opening appears. [hm_023] At this point, the banquet has not ended. The participants cannot yet know whether Liu Bang will leave safely or what happens after the banquet; only the danger currently visible in the room can be assessed. [hm_039]",
+          "retrieved_ids": [
+            "hm_023",
+            "hm_024",
+            "hm_026",
+            "hm_039"
+          ],
+          "cited_ids": [
+            "hm_023",
+            "hm_024",
+            "hm_039"
+          ],
+          "citations_valid": true,
+          "expected_terms_found": 2,
+          "expected_terms_total": 2,
+          "leaked_terms": [],
+          "provider": "offline",
+          "model": null,
+          "latency_ms": 2.69
+        },
+        {
+          "question": "Why does Fan Zeng raise his jade pendant?",
+          "role": "Liu Bang",
+          "act": 2,
+          "answer": "The room offers evidence, not certainty. What you can establish is this: During the banquet, Fan Zeng repeatedly looks at Xiang Yu and raises his jade pendant three times. His signals visibly urge Xiang Yu to make a decision, though observers cannot know every detail of his plan. [hm_020] Liu Bang knows Xiang Yu considered an attack, but he does not yet know who informed on him or the full extent of Fan Zeng's private intentions. [hm_016] As Xiang Zhuang dances, his movements repeatedly carry the blade dangerously close to Liu Bang. The pattern does not feel purely ceremonial, but it does not by itself prove who directed him or exactly why. [hm_025]",
+          "retrieved_ids": [
+            "hm_016",
+            "hm_019",
+            "hm_020",
+            "hm_025"
+          ],
+          "cited_ids": [
+            "hm_016",
+            "hm_020",
+            "hm_025"
+          ],
+          "citations_valid": true,
+          "expected_terms_found": 1,
+          "expected_terms_total": 1,
+          "leaked_terms": [],
+          "provider": "offline",
+          "model": null,
+          "latency_ms": 3.06
+        },
+        {
+          "question": "What is the true purpose of Xiang Zhuang's sword dance?",
+          "role": "Fan Zeng",
+          "act": 2,
+          "answer": "The room offers evidence, not certainty. What you can establish is this: Xiang Zhuang enters, toasts Xiang Yu, and asks to perform a sword dance because the military banquet lacks entertainment. The stated purpose is ceremonial. [hm_024] For Fan Zeng, the sword dance is not ambiguous: it is the contingency he created after Xiang Yu failed to act against Liu Bang. [hm_028] Fan Zeng summons Xiang Zhuang and orders him to offer a sword dance, approach Liu Bang during the performance, and kill him if an opening appears. [hm_023]",
+          "retrieved_ids": [
+            "hm_023",
+            "hm_024",
+            "hm_026",
+            "hm_028"
+          ],
+          "cited_ids": [
+            "hm_023",
+            "hm_024",
+            "hm_028"
+          ],
+          "citations_valid": true,
+          "expected_terms_found": 2,
+          "expected_terms_total": 2,
+          "leaked_terms": [],
+          "provider": "offline",
+          "model": null,
+          "latency_ms": 2.62
+        },
+        {
+          "question": "Why does Xiang Bo come to see me at night?",
+          "role": "Zhang Liang",
+          "act": 1,
+          "answer": "The room offers evidence, not certainty. What you can establish is this: Xiang Bo rides at night to Liu Bang's camp and privately warns Zhang Liang that Xiang Yu will attack. He urges Zhang Liang to leave with him. [hm_009] Zhang Liang once helped Xiang Bo during legal danger. Their old personal bond gives Xiang Bo a reason to warn Zhang Liang. [hm_008] Liu Bang treats Xiang Bo as an honored elder, proposes a marriage alliance, and insists he is waiting for Xiang Yu rather than claiming Guanzhong for himself. [hm_012]",
+          "retrieved_ids": [
+            "hm_008",
+            "hm_009",
+            "hm_012",
+            "hm_013"
+          ],
+          "cited_ids": [
+            "hm_008",
+            "hm_009",
+            "hm_012"
+          ],
+          "citations_valid": true,
+          "expected_terms_found": 2,
+          "expected_terms_total": 2,
+          "leaked_terms": [],
+          "provider": "offline",
+          "model": null,
+          "latency_ms": 1.76
+        },
+        {
+          "question": "What eventually happens to Cao Wushang?",
+          "role": "Liu Bang",
+          "act": 3,
+          "answer": "The room offers evidence, not certainty. What you can establish is this: After returning to his camp, Liu Bang has Cao Wushang executed for the secret report that nearly brought disaster upon him. [hm_038] Xiang Yu tells Liu Bang that the accusation came from Liu Bang's own officer Cao Wushang. Liu Bang now learns the informant's identity. [hm_018] Liu Bang knows Xiang Yu considered an attack, but he does not yet know who informed on him or the full extent of Fan Zeng's private intentions. [hm_016]",
+          "retrieved_ids": [
+            "hm_016",
+            "hm_018",
+            "hm_037",
+            "hm_038"
+          ],
+          "cited_ids": [
+            "hm_016",
+            "hm_018",
+            "hm_038"
+          ],
+          "citations_valid": true,
+          "expected_terms_found": 1,
+          "expected_terms_total": 1,
+          "leaked_terms": [],
+          "provider": "offline",
+          "model": null,
+          "latency_ms": 4.02
+        }
+      ],
+      "quality_score": 1.0
+    }
+  ]
+}

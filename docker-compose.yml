@@ -1,0 +1,15 @@
+services:
+  hongmen-game:
+    build: .
+    ports:
+      - "8501:8501"
+    environment:
+      LLM_PROVIDER: ${LLM_PROVIDER:-offline}
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      OPENAI_MODEL: ${OPENAI_MODEL:-gpt-4.1-mini}
+      MONITOR_DB: /app/runtime/monitoring.sqlite3
+    volumes:
+      - hongmen-runtime:/app/runtime
+
+volumes:
+  hongmen-runtime:
