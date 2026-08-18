@@ -808,12 +808,12 @@ SCENES = {
 
 SUGGESTED = {
     "en": {
-        1: ["Who is threatening me, and what can I know for certain?", "Why was I warned tonight?", "Who might be an ally?"],
+        1: ["Who is threatening me, and what can I know for certain?", "What danger prompted the warning tonight?", "Who might be an ally?"],
         2: ["Why is Xiang Zhuang performing a sword dance?", "What do Fan Zeng's gestures mean?", "Am I in immediate danger?"],
         3: ["Can Liu Bang leave the banquet safely?", "Who can intervene now?", "What changed during the sword dance?"],
     },
     "zh": {
-        1: ["谁在威胁我？目前有哪些事可以确定？", "为什么今晚有人来示警？", "谁可能是盟友？"],
+        1: ["谁在威胁我？目前有哪些事可以确定？", "今晚的警告因何而起？", "谁可能是盟友？"],
         2: ["项庄为什么突然舞剑？", "范增的动作意味着什么？", "我现在有直接危险吗？"],
         3: ["刘邦能安全离开宴会吗？", "现在谁能出面干预？", "舞剑期间发生了什么变化？"],
     },
@@ -1006,7 +1006,7 @@ def cached_documents() -> list[dict]:
 
 @st.cache_data(show_spinner=False)
 def cached_scene_art() -> dict[int, str]:
-    """Load the small, original SVG scene illustrations for inline animation."""
+    """Load the custom SVG scene illustrations for inline animation."""
     return {act_number: path.read_text(encoding="utf-8") for act_number, path in SCENE_ART_PATHS.items()}
 
 
@@ -1049,16 +1049,14 @@ with st.sidebar:
         )
         st.caption(METHOD_DESCRIPTIONS[language][method])
         st.caption(t["retrieval_help"])
-        provider_labels = {
-            t["provider_offline"]: "offline",
-            t["provider_openai"]: "openai",
-        }
-        selected_provider_label = st.selectbox(
-            t["provider"], list(provider_labels),
+        provider = st.selectbox(
+            t["provider"], ("offline", "openai"),
             index=1 if os.getenv("LLM_PROVIDER", "offline") == "openai" else 0,
-            key=f"answer_provider_label_{language}",
+            key="answer_provider",
+            format_func=lambda value: (
+                t["provider_openai"] if value == "openai" else t["provider_offline"]
+            ),
         )
-        provider = provider_labels[selected_provider_label]
         provider_guide = PROVIDER_GUIDE[language]
         st.markdown(
             f'<div class="mode-guide">{provider_guide["offline"]}<br><br>'

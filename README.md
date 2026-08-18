@@ -163,7 +163,7 @@ The Streamlit app has four views:
 - **Monitoring:** six charts for volume, latency, role, act, retrieval method, and feedback, plus spoiler-block counts.
 - **How it works:** an in-app explanation of the permission boundary and API setup.
 
-The entire experience—including labels, scenes, role briefings, evidence, action outcomes, and narration—switches between English and Chinese from the sidebar. Original ink-wash artwork, three animated act illustrations, seal-style action icons, subtle motion, and a parchment/cinnabar visual system give the prototype a historically inspired identity without assuming the player already knows the story.
+The entire experience—including labels, scenes, role briefings, evidence, action outcomes, and narration—switches between English and Chinese from the sidebar. Custom AI-generated ink-wash raster artwork, three custom animated SVG act illustrations, seal-style action icons, subtle motion, and a parchment/cinnabar visual system give the prototype a historically inspired identity without assuming the player already knows the story.
 
 The lightweight decision layer is deliberately separate from historical truth: choices alter the current room tension, player influence, and personal decision trail, while the RAG permission boundary and evidence remain fixed. The player begins in Act 1; later acts stay locked until the current investigation is resolved.
 
@@ -171,7 +171,7 @@ Choices also create a deterministic counterfactual timeline. The previous act ch
 
 Internal chunk IDs and retrieval scores are hidden from players by default. Reviewers can reveal them with **Show developer diagnostics** under Advanced AI settings.
 
-Monitoring data stays local in SQLite. No player text is sent externally in offline mode.
+Monitoring uses a local SQLite file. On a developer machine it remains on that machine; on Streamlit Community Cloud it is app-local, temporary storage that may reset when the app restarts. No player text is sent externally in offline mode.
 
 ## Quick start
 
@@ -198,7 +198,7 @@ The project has two answer providers:
 
 So the app, tests, evaluations, Docker workflow, and safety demonstration are ready without credentials. The offline narrator is intentionally reproducible, but it is not an LLM. Use the OpenAI provider when demonstrating live AI generation or running a live-model evaluation.
 
-For a one-time local demo, choose **OpenAI narration** under **Advanced AI settings** and paste a key into the password field. The key remains in the current Streamlit session, is passed directly to the OpenAI client, and is not written to `.env`, logs, or monitoring. A full browser refresh starts a new session and intentionally clears that field.
+For a one-time local demo, choose **OpenAI narration** under **Advanced AI settings** and paste a key into the password field. The key remains in the current Streamlit session, is passed directly to the OpenAI client, and is not written to `.env`, logs, or monitoring. Starting a new Streamlit session clears that field; an ordinary rerun within the same session does not.
 
 To keep the provider and key across local refreshes, place both values in the ignored `.env` file:
 
@@ -269,12 +269,14 @@ remains the final source of truth if its form differs.
 | Monitoring | 2/2 | SQLite feedback plus dashboard with six charts |
 | Containerization | 2/2 | Pinned Dockerfile and complete Docker Compose service |
 | Reproducibility | 2/2 | Checked-in data, pinned versions, credential-free path, tests, and run instructions |
-| Best practices | +3 | Hybrid retrieval, reranking, and query rewriting all implemented and evaluated |
+| Best practices | +2 guaranteed, +1 reviewer-dependent | Reranking and query rewriting are implemented and evaluated. BM25 + TF-IDF score fusion is also implemented, but the hybrid-search point depends on whether the reviewer accepts sparse TF-IDF as vector search. |
 | Cloud deployment | 0/+2 | Deployment runbook is ready; no public URL is claimed yet |
 
-That is **18/18 core points + 3 best-practice points = 21 points before
-deployment and discretionary bonus points**. The final score remains the peer
-reviewer's decision.
+That is **18/18 core points + 2 unambiguous best-practice points = 20
+evidence-backed points before deployment and discretionary bonus points**. The
+total becomes 21 if the reviewer accepts the evaluated BM25 + TF-IDF score
+fusion as hybrid vector search. The final score remains the peer reviewer's
+decision.
 
 ## Repository structure
 
@@ -289,7 +291,7 @@ reviewer's decision.
 ├── ingestion/ingest.py            # validation, JSON snapshot, dlt/DuckDB load
 ├── evaluation/                    # retrieval and end-to-end ground truth/results
 ├── tests/                         # permission and spoiler tests
-├── assets/                        # original artwork and current UI screenshots
+├── assets/                        # custom AI-assisted artwork and current UI screenshots
 ├── docs/story-reference.md        # short Chinese source excerpts and reading links
 ├── PROJECT_CHECKLIST.md           # official-rubric evidence map
 ├── DEPLOYMENT.md                  # Streamlit Community Cloud runbook

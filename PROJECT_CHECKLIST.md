@@ -43,7 +43,9 @@ Core evidence: **18/18 points claimed**.
 
 ## Best practices and bonus
 
-- [x] **Hybrid search — +1.** Implemented and evaluated.
+- [ ] **Hybrid search — +0/+1, reviewer-dependent.** BM25 and sparse TF-IDF
+  scores are fused and evaluated, but this point should be claimed only if the
+  reviewer accepts TF-IDF as vector search under the active rubric.
 - [x] **Document reranking — +1.** Implemented, evaluated, and used by default.
 - [x] **Query rewriting — +1.** Implemented and evaluated.
 - [ ] **Cloud deployment — +0/+2.** `DEPLOYMENT.md` is ready, but these points
@@ -52,8 +54,8 @@ Core evidence: **18/18 points claimed**.
   defense, bilingual UI, counterfactual endings, and original visual design are
   available for the reviewer to assess; no self-awarded score is assumed.
 
-Current evidence-backed claim: **21 points before deployment and discretionary
-bonus points**.
+Current evidence-backed claim: **20 points before deployment and discretionary
+bonus points**; **21** if the reviewer awards the hybrid-search point.
 
 ## Reproduction commands
 

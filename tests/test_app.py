@@ -48,12 +48,38 @@ def test_language_toggle_switches_interface_and_answer_to_chinese():
     assert app.title[0].value == "鸿门宴 AI 剧本主持人"
     assert widget_by_label(app.selectbox, "玩家角色").options == ["刘邦", "项羽", "张良", "范增"]
     widget_by_label(app.button, "暗中核实警告").click().run(timeout=20)
-    widget_by_label(app.text_input, "向主持人提问").set_value("为什么今晚有人来示警？")
+    widget_by_label(app.text_input, "向主持人提问").set_value("今晚的警告因何而起？")
     widget_by_label(app.button, "提问").click().run(timeout=20)
     rendered = " ".join(item.value for item in app.markdown if item.value)
     assert "剧本主持人" in rendered
     assert "宴席中的每个动作" in rendered
     assert "hm_024" not in rendered
+
+
+def test_language_toggle_preserves_the_selected_answer_provider(monkeypatch):
+    monkeypatch.setenv("LLM_PROVIDER", "openai")
+    app = AppTest.from_file("app.py").run(timeout=20)
+    widget_by_label(app.selectbox, "Answer provider").set_value("offline").run(timeout=20)
+
+    widget_by_label(app.radio, "Language / 语言").set_value("中文").run(timeout=20)
+
+    assert widget_by_label(app.selectbox, "回答方式").value == "offline"
+    assert app.session_state["answer_provider"] == "offline"
+    assert not app.exception
+
+
+def test_english_warning_suggestion_retrieves_permitted_evidence():
+    app = AppTest.from_file("app.py").run(timeout=20)
+    widget_by_label(app.button, "Investigate the warning discreetly").click().run(timeout=20)
+    widget_by_label(app.text_input, "Ask the Game Master").set_value(
+        "What danger prompted the warning tonight?"
+    )
+    widget_by_label(app.button, "Ask").click().run(timeout=20)
+
+    rendered = " ".join(item.value for item in app.markdown if item.value)
+    assert "not yet have enough permitted information" not in rendered
+    assert "The room offers evidence" in rendered
+    assert not app.exception
 
 
 def test_answering_unlocks_and_advances_to_the_next_act():
@@ -132,9 +158,7 @@ def test_technical_settings_have_friendly_labels_and_explanations():
 
 def test_openai_provider_offers_session_only_password_field():
     app = AppTest.from_file("app.py").run(timeout=20)
-    widget_by_label(app.selectbox, "Answer provider").set_value(
-        "OpenAI narration (API key required)"
-    ).run(timeout=20)
+    widget_by_label(app.selectbox, "Answer provider").set_value("openai").run(timeout=20)
     api_key = widget_by_label(app.text_input, "OpenAI API key")
     assert api_key.proto.type == api_key.proto.PASSWORD
     api_key.set_value("test-session-key").run(timeout=20)

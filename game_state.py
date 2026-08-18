@@ -5,9 +5,9 @@ from dataclasses import dataclass, field
 
 ROLES = ("Liu Bang", "Xiang Yu", "Zhang Liang", "Fan Zeng")
 ACTS = {
-    1: "Before the Banquet",
+    1: "Night Warning",
     2: "The Banquet",
-    3: "Escape",
+    3: "Sword Dance",
 }
 
 

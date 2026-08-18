@@ -17,12 +17,10 @@ data, and a credential-free offline mode.
 
 1. Open <https://share.streamlit.io> and connect GitHub.
 2. Choose **Create app** and select the repository and branch containing this project.
-3. Set the entrypoint to `app.py` when this project is its own repository.
-4. If deploying from the existing Zoomcamp repository, use:
-   `projects/gpt-work/zoomcamp-llm-2026-project/app.py`.
-5. Open **Advanced settings**, select Python 3.12, and paste the non-secret
+3. Set the entrypoint to `app.py`.
+4. Open **Advanced settings**, select Python 3.12, and paste the non-secret
    settings from `.streamlit/secrets.toml.example`.
-6. Deploy and run one complete Act 1 question from the public URL.
+5. Deploy and run one complete Act 1 question from the public URL.
 
 ### API-key policy
 
